@@ -1,0 +1,69 @@
+FF..........FF...F
+======================================================================
+FAIL: test_negative_and_float_values (test_example.TestBoundary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmp27lp08uf/test_example.py", line 53, in test_negative_and_float_values
+    self.assertAlmostEqual(r["rmse"], math.sqrt(2.5))
+AssertionError: 1.5 != 1.5811388300841898 within 7 places (0.08113883008418976 difference)
+
+======================================================================
+FAIL: test_rmse_penalizes_large_error (test_example.TestBoundary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmp27lp08uf/test_example.py", line 57, in test_rmse_penalizes_large_error
+    self.assertEqual((r["mae"], r["rmse"]), (1.0, 2.0))
+AssertionError: Tuples differ: (1.0, 1.0) != (1.0, 2.0)
+
+First differing element 1:
+1.0
+2.0
+
+- (1.0, 1.0)
+?       ^
+
++ (1.0, 2.0)
+?       ^
+
+
+======================================================================
+FAIL: test_cli_output_matches_readme (test_example.TestNormal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmp27lp08uf/test_example.py", line 34, in test_cli_output_matches_readme
+    self.assertEqual(out, (
+AssertionError: 'vali[18 chars]SE=0.666667\nidentical: MAE=0.000000 RMSE=0.00[243 chars]67\n' != 'vali[18 chars]SE=0.816497\nidentical: MAE=0.000000 RMSE=0.00[243 chars]97\n'
+- valid: MAE=0.666667 RMSE=0.666667
+?                             ^^^^
++ valid: MAE=0.666667 RMSE=0.816497
+?                            ++ ^^
+  identical: MAE=0.000000 RMSE=0.000000
+  length_mismatch: ERROR length mismatch: truth has 3 values, prediction has 2
+  missing_value: ERROR prediction[1] is missing (None)
+  empty: ERROR empty input: need at least one (truth, prediction) pair
+- recovered: MAE=0.666667 RMSE=0.666667
+?                                 ^^^^
++ recovered: MAE=0.666667 RMSE=0.816497
+?                                ++ ^^
+
+
+======================================================================
+FAIL: test_exact_example (test_example.TestNormal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmp27lp08uf/test_example.py", line 18, in test_exact_example
+    self.assertAlmostEqual(r["rmse"], math.sqrt(2 / 3))
+AssertionError: 0.6666666666666666 != 0.816496580927726 within 7 places (0.1498299142610594 difference)
+
+======================================================================
+FAIL: test_valid_call_after_each_invalid_one (test_example.TestRecovery)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmp27lp08uf/test_example.py", line 119, in test_valid_call_after_each_invalid_one
+    self.assertAlmostEqual(r["rmse"], math.sqrt(2 / 3))
+AssertionError: 0.6666666666666666 != 0.816496580927726 within 7 places (0.1498299142610594 difference)
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.011s
+
+FAILED (failures=5)
