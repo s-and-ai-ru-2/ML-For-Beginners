@@ -1,0 +1,39 @@
+..F....F..
+======================================================================
+FAIL: test_no_positive_predictions_precision_zero (test_example.TestBoundary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmpcjnqbpmy/test_example.py", line 39, in test_no_positive_predictions_precision_zero
+    self.assertEqual((r["TP"], r["FN"], r["FP"], r["TN"]), (0, 2, 0, 2))
+AssertionError: Tuples differ: (0, 0, 2, 2) != (0, 2, 0, 2)
+
+First differing element 1:
+0
+2
+
+- (0, 0, 2, 2)
+?        ---
+
++ (0, 2, 0, 2)
+?     +++
+
+
+======================================================================
+FAIL: test_argument_order_matters (test_example.TestNormal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmpcjnqbpmy/test_example.py", line 32, in test_argument_order_matters
+    self.assertEqual((r["FN"], r["FP"]), (2, 0))
+AssertionError: Tuples differ: (0, 2) != (2, 0)
+
+First differing element 0:
+0
+2
+
+- (0, 2)
++ (2, 0)
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.011s
+
+FAILED (failures=2)
