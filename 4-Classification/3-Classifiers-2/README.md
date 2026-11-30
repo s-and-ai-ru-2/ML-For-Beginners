@@ -220,6 +220,16 @@ This method of Machine Learning "combines the predictions of several base estima
 
 ---
 
+## 🧪 Applied lab: precision and recall at the boundaries (R37-T032)
+
+The `classification_report` you used above is built from precision and recall. But what happens when a classifier never predicts a class at all? The [R37-T032 applied lab](applied-labs/r37-t032/README.md) is a small, local Python example. It computes a binary confusion matrix, precision and recall from fixed labels. Its fixture table covers the smallest valid, boundary and invalid inputs. It needs no extra packages. The predictions are hand-written fixtures, not output from the models in this lesson.
+
+```bash
+python3 4-Classification/3-Classifiers-2/applied-labs/r37-t032/example.py
+```
+
+For `y_true=[1,1,0,0]`, `y_pred=[1,0,1,0]`, the expected output is `TP=1 FP=1 FN=1 TN=1 precision=0.50 recall=0.50`. When a denominator is exactly 0 (for example, no positive predictions), the metric is reported as `0.0`. The run ends with `OK: 11 fixture rows match`.
+
 ## 🚀Challenge
 
 Each of these techniques has a large number of parameters that you can tweak. Research each one's default parameters and think about what tweaking these parameters would mean for the model's quality.

@@ -1,0 +1,19 @@
+test_denominator_one_uses_formula (test_example.TestBoundaryDecision) ... ok
+test_denominator_zero_is_zero (test_example.TestBoundaryDecision) ... ok
+test_smallest_valid_input (test_example.TestBoundaryDecision) ... ok
+test_missing_validation_is_caught (test_example.TestDeliberatelyWrong) ... ok
+test_policy_of_one_is_caught (test_example.TestDeliberatelyWrong) ... ok
+test_swapped_fp_fn_is_caught (test_example.TestDeliberatelyWrong) ... ok
+test_each_row_individually (test_example.TestFixtureTable) ... ok
+test_every_fixture_row_matches (test_example.TestFixtureTable) ... ok
+test_fixture_covers_all_kinds (test_example.TestFixtureTable) ... ok
+test_broken_fixture_exits_nonzero (test_example.TestFreshProcess) ... ok
+test_script_exits_zero_and_reports_rows (test_example.TestFreshProcess) ... ok
+test_no_positive_predictions_precision_zero (test_example.TestWorkedCase) ... ok
+test_worked_case (test_example.TestWorkedCase) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.027s
+
+OK
+exit code: 0
