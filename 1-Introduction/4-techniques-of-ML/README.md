@@ -116,3 +116,18 @@ Search online for interviews with data scientists who discuss their daily work. 
 ## Assignment
 
 [Interview a data scientist](assignment.md)
+
+## Applied example: scenario rubric checker (local, simulated)
+
+This small standard-library example encodes fictional scenarios as asset,
+threat, control and residual-risk fields and checks them against a structural
+rubric. See [applied-labs/r37-t036](./applied-labs/r37-t036/README.md).
+
+- Invocation: `python3 1-Introduction/4-techniques-of-ML/applied-labs/r37-t036/example.py`
+- Fixture: three fictional scenarios (`complete`, `missing_asset`, `unrelated_control`)
+- Expected output:
+  `complete: pass`, `missing_asset: fail (missing:asset)`,
+  `unrelated_control: review (control_unrelated_to_threat)`
+- Limits: the checker verifies structure only; a human judges the explanation.
+  Keyword matching is a heuristic. Simulation only, with no real data, model or
+  service. Prerequisites: Python 3 only.

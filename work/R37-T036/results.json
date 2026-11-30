@@ -1,0 +1,93 @@
+{
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/python3 -m unittest discover -s 1-Introduction/4-techniques-of-ML/applied-labs/r37-t036 -p test_*.py",
+  "inputs": {
+    "complete": {
+      "asset": "Fictional library loan records used as training data",
+      "threat": "Unauthorized access to loan records exposes borrower data",
+      "control": "Role-based access restricts who can read loan records",
+      "residual_risk": "Authorised staff could still misuse their access"
+    },
+    "missing_asset": {
+      "asset": "",
+      "threat": "Mislabeled rows silently degrade the trained model",
+      "control": "A second reviewer checks labels before training",
+      "residual_risk": "Reviewers may share the same blind spots"
+    },
+    "unrelated_control": {
+      "asset": "Fictional survey dataset about neighborhood transport",
+      "threat": "Training data is biased toward one neighborhood",
+      "control": "Install a fire extinguisher in the server room",
+      "residual_risk": "Other neighborhoods stay under-represented"
+    }
+  },
+  "expected": {
+    "complete": {
+      "status": "pass",
+      "errors": [],
+      "flags": []
+    },
+    "missing_asset": {
+      "status": "fail",
+      "errors": [
+        "missing:asset"
+      ],
+      "flags": []
+    },
+    "unrelated_control": {
+      "status": "review",
+      "errors": [],
+      "flags": [
+        "control_unrelated_to_threat"
+      ]
+    }
+  },
+  "actual": {
+    "complete": {
+      "status": "pass",
+      "errors": [],
+      "flags": []
+    },
+    "missing_asset": {
+      "status": "fail",
+      "errors": [
+        "missing:asset"
+      ],
+      "flags": []
+    },
+    "unrelated_control": {
+      "status": "review",
+      "errors": [],
+      "flags": [
+        "control_unrelated_to_threat"
+      ]
+    }
+  },
+  "before_refactor": {
+    "complete": {
+      "status": "pass",
+      "errors": [],
+      "flags": []
+    },
+    "missing_asset": {
+      "status": "fail",
+      "errors": [
+        "missing:asset"
+      ],
+      "flags": []
+    },
+    "unrelated_control": {
+      "status": "review",
+      "errors": [],
+      "flags": [
+        "control_unrelated_to_threat"
+      ]
+    }
+  },
+  "before_equals_after": true,
+  "actual_equals_expected": true,
+  "tests_run": 15,
+  "real_exit_code": 0,
+  "mutant_exit_code": 1
+}
