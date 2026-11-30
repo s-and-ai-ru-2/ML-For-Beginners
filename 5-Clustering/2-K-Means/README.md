@@ -228,6 +228,16 @@ Variance is defined as "the average of the squared differences from the Mean" [(
 
 ---
 
+## 🧪 Applied lab: the nearest-centroid step, checked two ways (R37-T033)
+
+Every K-Means iteration starts by assigning each sample to its nearest centroid. The [R37-T033 applied lab](applied-labs/r37-t033/README.md) isolates that step in plain Python, with two fixed centroids. It uses squared Euclidean distance and a declared tie rule: on a tie, the first centroid wins. Points that aren't 2D are rejected. It compares a direct implementation with an independent perpendicular-bisector calculation and a hand-written table, all on the same inputs. No packages or datasets are needed. The centroids are fixed by hand, so this is not a full K-Means run.
+
+```bash
+python3 5-Clustering/2-K-Means/applied-labs/r37-t033/example.py
+```
+
+With centroids `(0,0)` and `(4,0)`, the points `(1,0), (3,0), (2,0)` map to `[0, 1, 0]`. `(2,0)` is a tie, so it goes to centroid 0. The run ends with `OK: 9 points, all three sources agree`.
+
 ## 🚀Challenge
 
 Spend some time with this notebook, tweaking parameters. Can you improve the accuracy of the model by cleaning  the data more (removing outliers, for example)? You can use weights to give more weight to given data samples. What else can you do to create better clusters?
