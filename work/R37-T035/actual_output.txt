@@ -1,0 +1,8 @@
+centroids=[(0, 0), (4, 0)] points=[(1, 0), (3, 0), (2, 0)]
+labels=[0, 1, 0] (expected [0, 1, 0])
+service calls=6 (adapter: local, deterministic - MOCK)
+rejected (1, 0, 0): point must be 2D, got (1, 0, 0)
+rejected (1,): point must be 2D, got (1,)
+simulated outage -> ServiceError: distance service failed: simulated outage
+OK: worked case matches
+exit code: 0
