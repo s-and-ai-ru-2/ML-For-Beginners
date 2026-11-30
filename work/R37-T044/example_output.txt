@@ -1,0 +1,22 @@
+=== Nearest-centroid assignment ===
+Centroids: [(0, 0), (4, 0)]
+Points:    [(1, 0), (3, 0), (2, 0)]
+Tie rule:  first-centroid (lowest index) wins
+
+Point 0 (1, 0):
+  d²(centroid 0) = 1 ← nearest
+  d²(centroid 1) = 9
+
+Point 1 (3, 0):
+  d²(centroid 0) = 9
+  d²(centroid 1) = 1 ← nearest
+
+Point 2 (2, 0):
+  d²(centroid 0) = 4 (TIE) ← nearest
+  d²(centroid 1) = 4 (TIE)
+
+Assignments: [0, 1, 0]
+Expected:    [0, 1, 0]
+
+Invariant: each point is assigned to the centroid with the smallest
+squared Euclidean distance, with ties broken by first-centroid rule.
