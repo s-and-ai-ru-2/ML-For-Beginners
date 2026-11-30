@@ -297,3 +297,14 @@ Explore SMOTE's API. What use cases is it best used for? What problems does it s
 ## Assignment 
 
 [Explore classification methods](assignment.md)
+
+---
+## Applied Lab: Classification Evaluation (`R37-T049`)
+
+See [applied-labs/r37-t049/README.md](applied-labs/r37-t049/README.md) for a local **Python 3 standard library** example (`json`, `unittest` — no `pandas`, `imblearn`, or `cuisines.csv`) computing a binary confusion matrix, `precision`, and `recall` on **fixed synthetic label vectors** with an explicit zero-denominator policy and three applied scenario questions.
+
+- **Prerequisite tools:** Python 3 standard library (`python3`) and a local checkout.
+- **Exact invocation (example):** `python3 4-Classification/1-Introduction/applied-labs/r37-t049/example.py`
+- **Automated check:** `python3 -m unittest discover -s 4-Classification/1-Introduction/applied-labs/r37-t049 -p "test_*.py"`
+- **Fixture & expected output:** Runs 3 scenario checks: (1) `y_true=[1,1,0,0], y_pred=[1,0,1,0]` -> `TP=1, FN=1, FP=1, TN=1, precision=0.5, recall=0.5`; (2) `y_true=[1,1,1,0], y_pred=[1,0,0,0]` vs swapped order swaps `FN=2, FP=0` (`precision=1.0, recall=1/3`) into `FN=0, FP=2` (`precision=1/3, recall=1.0`); (3) `[1,1,0,0]` vs `[0,0,0,0]` yields `precision=0.0, recall=0.0` under `zero_division_policy="return_zero"`.
+- **Scope & limitations:** Evaluates fixed synthetic binary vectors only; does not train a classifier, run SMOTE on `cuisines.csv`, or claim real-world model accuracy.

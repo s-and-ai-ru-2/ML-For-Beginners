@@ -1,0 +1,12 @@
+test_assessment_runner_matches_expected (test_example.TestClassificationEvaluation) ... ok
+test_boundary_zero_actual_positives_recall_policy (test_example.TestClassificationEvaluation) ... ok
+test_q1_predict_output_fixture (test_example.TestClassificationEvaluation) ... ok
+test_q2_diagnose_swapped_label_order (test_example.TestClassificationEvaluation) ... ok
+test_q3_boundary_zero_positive_predictions_policy (test_example.TestClassificationEvaluation) ... ok
+test_rejects_invalid_inputs (test_example.TestClassificationEvaluation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
+exit_code=0

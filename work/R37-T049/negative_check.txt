@@ -1,0 +1,60 @@
+test_assessment_runner_matches_expected (test_example.TestClassificationEvaluation) ... FAIL
+test_boundary_zero_actual_positives_recall_policy (test_example.TestClassificationEvaluation) ... FAIL
+test_q1_predict_output_fixture (test_example.TestClassificationEvaluation) ... FAIL
+test_q2_diagnose_swapped_label_order (test_example.TestClassificationEvaluation) ... FAIL
+test_q3_boundary_zero_positive_predictions_policy (test_example.TestClassificationEvaluation) ... FAIL
+test_rejects_invalid_inputs (test_example.TestClassificationEvaluation) ... FAIL
+
+======================================================================
+FAIL: test_assessment_runner_matches_expected (test_example.TestClassificationEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/4-Classification/1-Introduction/applied-labs/r37-t049/test_example.py", line 69, in test_assessment_runner_matches_expected
+    self.assertEqual(checks["q1_predict_output"]["precision"], 0.5)
+AssertionError: 99.0 != 0.5
+
+======================================================================
+FAIL: test_boundary_zero_actual_positives_recall_policy (test_example.TestClassificationEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/4-Classification/1-Introduction/applied-labs/r37-t049/test_example.py", line 46, in test_boundary_zero_actual_positives_recall_policy
+    self.assertEqual(res["fp"], 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_q1_predict_output_fixture (test_example.TestClassificationEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/4-Classification/1-Introduction/applied-labs/r37-t049/test_example.py", line 11, in test_q1_predict_output_fixture
+    self.assertEqual(res["tp"], 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_q2_diagnose_swapped_label_order (test_example.TestClassificationEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/4-Classification/1-Introduction/applied-labs/r37-t049/test_example.py", line 24, in test_q2_diagnose_swapped_label_order
+    self.assertAlmostEqual(correct["precision"], 1.0)
+AssertionError: 99.0 != 1.0 within 7 places (98.0 difference)
+
+======================================================================
+FAIL: test_q3_boundary_zero_positive_predictions_policy (test_example.TestClassificationEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/4-Classification/1-Introduction/applied-labs/r37-t049/test_example.py", line 33, in test_q3_boundary_zero_positive_predictions_policy
+    self.assertEqual(res["precision"], 0.0)
+AssertionError: 99.0 != 0.0
+
+======================================================================
+FAIL: test_rejects_invalid_inputs (test_example.TestClassificationEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/4-Classification/1-Introduction/applied-labs/r37-t049/test_example.py", line 57, in test_rejects_invalid_inputs
+    evaluate_binary_classification([], [])
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+FAILED (failures=6)
+exit_code=1

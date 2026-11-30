@@ -1,0 +1,17 @@
+{
+  "q1_predict_output": {
+    "y_true": [1, 1, 0, 0],
+    "y_pred": [1, 0, 1, 0],
+    "zero_division_policy": "return_zero"
+  },
+  "q2_diagnose_label_order": {
+    "y_true": [1, 1, 1, 0],
+    "y_pred": [1, 0, 0, 0],
+    "zero_division_policy": "return_zero"
+  },
+  "q3_boundary_zero_predictions": {
+    "y_true": [1, 1, 0, 0],
+    "y_pred": [0, 0, 0, 0],
+    "zero_division_policy": "return_zero"
+  }
+}
