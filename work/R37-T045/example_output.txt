@@ -1,0 +1,18 @@
+=== Binary classification evaluation (local adapter) ===
+
+y_true = [1, 1, 0, 0]
+y_pred = [1, 0, 1, 0]
+TP=1, FN=1, FP=1, TN=1
+Precision = 0.5
+Recall    = 0.5
+
+No positive predictions: y_true=[0, 0, 0], y_pred=[0, 0, 0]
+Precision = 0 (zero-denominator policy: 0)
+Recall    = 0 (zero-denominator policy: 0)
+
+MOCK LIMITATIONS: This local adapter does not establish:
+  - Real model inference behavior (latency, non-determinism)
+  - Distribution shift between train/eval data
+  - Multi-class classification
+  - Threshold tuning effects on precision/recall
+  - Probabilistic calibration of model outputs
