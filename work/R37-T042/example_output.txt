@@ -1,0 +1,26 @@
+=== Approach 1: Direct dispatch ===
+  Input:  {"tool": "add", "a": 2, "b": 3}
+  Output: {'result': 5}
+
+  Input:  {"tool": "multiply", "a": 2, "b": 3}
+  Output: {'result': 6}
+
+  Input:  {"tool": "unknown", "a": 1, "b": 2}
+  Output: {'error': "Unknown tool: 'unknown'. Allowed: ['add', 'multiply']", 'code': 'UNKNOWN_TOOL'}
+
+  Input:  {"tool": "add", "a": "x", "b": 3}
+  Output: {'error': "Argument 'a' must be numeric, got str: 'x'", 'code': 'INVALID_ARGUMENT'}
+
+=== Approach 2: Expected-result table ===
+  add(2, 3) -> 5
+  multiply(2, 3) -> 6
+  add(0, 0) -> 0
+  multiply(0, 5) -> 0
+  add(-1, 1) -> 0
+
+=== Comparison: both approaches with identical inputs ===
+  add(2,3): dispatch=5, table=5, match=True
+  multiply(2,3): dispatch=6, table=6, match=True
+  add(0,0): dispatch=0, table=0, match=True
+  multiply(0,5): dispatch=0, table=0, match=True
+  add(-1,1): dispatch=0, table=0, match=True
