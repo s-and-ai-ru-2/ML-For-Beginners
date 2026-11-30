@@ -330,3 +330,16 @@ Before you apply clustering algorithms, as we have learned, it's a good idea to 
 ## Assignment
 
 [Research other visualizations for clustering](assignment.md)
+
+---
+
+## Applied Lab: Nearest-Centroid Assignment (R37-T044)
+
+- **Lab:** [applied-labs/r37-t044/README.md](applied-labs/r37-t044/README.md)
+- **Scope & Limitations:** Local teaching fixture assigning 2D points to two fixed centroids using squared Euclidean distance and a first-centroid tie rule, recording step-by-step state traces and verifying invariants. **Assignment step only** — does not update centroids or iterate to convergence. Requires Python 3 standard library only.
+- **Invocation:**
+  ```bash
+  python3 5-Clustering/1-Visualize/applied-labs/r37-t044/example.py
+  python3 -m unittest discover -s 5-Clustering/1-Visualize/applied-labs/r37-t044 -p "test_*.py"
+  ```
+- **Fixture & Expected Output:** Centroids `(0, 0)` and `(4, 0)` with points `(1, 0)`, `(3, 0)`, `(2, 0)` map to `[0, 1, 0]`; invalid-dimensional points raise `ValueError`.
