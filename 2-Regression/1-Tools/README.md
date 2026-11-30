@@ -224,3 +224,16 @@ Read more about the concept of regression and think about what kinds of question
 ## Assignment
 
 [A different dataset](assignment.md)
+
+---
+
+## Applied Lab: Typed Tool Dispatch (R37-T042)
+
+- **Lab:** [applied-labs/r37-t042/README.md](applied-labs/r37-t042/README.md)
+- **Scope & Limitations:** Local contract fixture dispatching JSON calls for `add(a, b)` and `multiply(a, b)` via an explicit allowlist and numeric validation, compared against an expected-result table. **Not a full MCP transport implementation** (no network transport, schema negotiation, or streaming). Requires Python 3 standard library only.
+- **Invocation:**
+  ```bash
+  python3 2-Regression/1-Tools/applied-labs/r37-t042/example.py
+  python3 -m unittest discover -s 2-Regression/1-Tools/applied-labs/r37-t042 -p "test_*.py"
+  ```
+- **Fixture & Expected Output:** `add(2, 3)` → `{'result': 5}`; `multiply(2, 3)` → `{'result': 6}`; unknown tool or string argument `a` returns a structured error without executing another tool.
