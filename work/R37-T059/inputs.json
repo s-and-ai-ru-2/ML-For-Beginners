@@ -1,0 +1,18 @@
+{
+  "goal_run": {
+    "start_state": 0,
+    "actions": ["right", "right"],
+    "max_steps": 5
+  },
+  "repeated_left_run": {
+    "start_state": 0,
+    "actions": ["left", "left", "left", "left", "left", "left"],
+    "max_steps": 5
+  },
+  "applied_questions": {
+    "q1_detour": {"start_state": 0, "actions": ["right", "left", "right", "right"], "max_steps": 5},
+    "q2_already_terminal": {"start_state": 2, "actions": ["right"], "max_steps": 5},
+    "q2_invalid_action": {"start_state": 0, "actions": ["jump"], "max_steps": 5},
+    "q3_left_boundary": {"state": 0, "action": "left"}
+  }
+}

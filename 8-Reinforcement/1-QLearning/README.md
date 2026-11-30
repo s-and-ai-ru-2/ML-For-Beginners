@@ -314,6 +314,21 @@ The learnings can be summarized as:
 
 Overall, it is important to remember that the success and quality of the learning process significantly depends on parameters, such as learning rate, learning rate decay, and discount factor. Those are often called **hyperparameters**, to distinguish them from **parameters**, which we optimize during training (for example, Q-Table coefficients). The process of finding the best hyperparameter values is called **hyperparameter optimization**, and it deserves a separate topic.
 
+## Applied Lab: Finite-State Reward Trace (`R37-T059`)
+
+See [applied-labs/r37-t059/README.md](applied-labs/r37-t059/README.md) for a local Python 3 standard-library 3-state chain simulation (`states = {0, 1, 2}`, terminal state `2`, reward `1` only on entry into `2`, 5-step episode cap) plus three applied scenario-assessment questions.
+
+- **Scope and limitation**: Deterministic fixed-action chain simulation only; does not run Q-table updates, `rlboard.py`, or stochastic exploration.
+- **Fixtures**:
+  - `start_state=0`, `["right", "right"]` -> `final_state=2`, `total_reward=1`, `steps=2`, `terminated_reason="terminal_reached"`
+  - `start_state=0`, `["left"] * 6` -> `final_state=0`, `total_reward=0`, `steps=5`, `terminated_reason="step_cap"`
+- **Invocation** (from repo root):
+
+```bash
+python3 8-Reinforcement/1-QLearning/applied-labs/r37-t059/example.py
+python3 -m unittest discover -s 8-Reinforcement/1-QLearning/applied-labs/r37-t059 -p "test_*.py"
+```
+
 ## [Post-lecture quiz](https://ff-quizzes.netlify.app/en/ml/)
 
 ## Assignment 

@@ -1,0 +1,74 @@
+{
+  "note": "local 3-state chain simulation; no Q-learning training or external environment",
+  "goal_run": {
+    "note": "deterministic 3-state chain simulation (no Q-table training)",
+    "start_state": 0,
+    "max_steps": 5,
+    "final_state": 2,
+    "total_reward": 1,
+    "steps": 2,
+    "terminated_reason": "terminal_reached",
+    "trace": [
+      {
+        "step": 1,
+        "state": 0,
+        "action": "right",
+        "next_state": 1,
+        "reward": 0
+      },
+      {
+        "step": 2,
+        "state": 1,
+        "action": "right",
+        "next_state": 2,
+        "reward": 1
+      }
+    ]
+  },
+  "repeated_left_run": {
+    "note": "deterministic 3-state chain simulation (no Q-table training)",
+    "start_state": 0,
+    "max_steps": 5,
+    "final_state": 0,
+    "total_reward": 0,
+    "steps": 5,
+    "terminated_reason": "step_cap",
+    "trace": [
+      {
+        "step": 1,
+        "state": 0,
+        "action": "left",
+        "next_state": 0,
+        "reward": 0
+      },
+      {
+        "step": 2,
+        "state": 0,
+        "action": "left",
+        "next_state": 0,
+        "reward": 0
+      },
+      {
+        "step": 3,
+        "state": 0,
+        "action": "left",
+        "next_state": 0,
+        "reward": 0
+      },
+      {
+        "step": 4,
+        "state": 0,
+        "action": "left",
+        "next_state": 0,
+        "reward": 0
+      },
+      {
+        "step": 5,
+        "state": 0,
+        "action": "left",
+        "next_state": 0,
+        "reward": 0
+      }
+    ]
+  }
+}
