@@ -361,6 +361,16 @@ To review, the steps are:
 
 When you started, you had a dataset with columns and data but not all of it could be verified or used. You've explored the data, filtered out what you don't need, converted tags into something useful, calculated your own averages, added some sentiment columns and hopefully, learned some interesting things about processing natural text.
 
+## 🧪 Applied lab: token-budget preflight (R37-T034)
+
+Before review text is sent to a model with a limited input size, a "preflight" check counts the tokens, compares the count with a budget, and reports any truncation. The [R37-T034 applied lab](applied-labs/r37-t034/README.md) does this in plain Python. It records the state after each step (input → tokenize → compare → truncate → report) and tests the invariants that link those states to the final output. **The tokenizer here is a teaching approximation** (whitespace-separated words), not any model's real tokenizer. No packages or datasets are needed.
+
+```bash
+python3 6-NLP/5-Hotel-Reviews-2/applied-labs/r37-t034/example.py
+```
+
+With a budget of 3, `"one two three four"` retains `['one', 'two', 'three']` and reports 1 removed token. Empty input retains nothing, and a negative budget is rejected. The run ends with `OK: 4 cases, all invariants hold`.
+
 ## [Post-lecture quiz](https://ff-quizzes.netlify.app/en/ml/)
 
 ## Challenge
