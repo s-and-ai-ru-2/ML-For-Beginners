@@ -1,0 +1,14 @@
+test_applied_question_1_predict_detour_output (test_example.TestFiniteStateRewardTrace.test_applied_question_1_predict_detour_output) ... ok
+test_applied_question_2_diagnose_terminal_entry_and_invalid_action (test_example.TestFiniteStateRewardTrace.test_applied_question_2_diagnose_terminal_entry_and_invalid_action) ... ok
+test_applied_question_3_boundary_policy_clamps_at_zero (test_example.TestFiniteStateRewardTrace.test_applied_question_3_boundary_policy_clamps_at_zero) ... ok
+test_cli_outputs_expected_json (test_example.TestFiniteStateRewardTrace.test_cli_outputs_expected_json) ... ok
+test_invalid_state_and_max_steps_raise_value_error (test_example.TestFiniteStateRewardTrace.test_invalid_state_and_max_steps_raise_value_error) ... ok
+test_repeated_left_hits_step_cap_with_zero_reward (test_example.TestFiniteStateRewardTrace.test_repeated_left_hits_step_cap_with_zero_reward) ... ok
+test_right_right_reaches_terminal_with_reward_one (test_example.TestFiniteStateRewardTrace.test_right_right_reaches_terminal_with_reward_one) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
+
+EXIT_CODE=0
