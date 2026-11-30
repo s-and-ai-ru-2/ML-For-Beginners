@@ -1,0 +1,13 @@
+test_cli_evaluates_all_three_fictional_scenarios (test_example.TestSecurityScenarioRubric.test_cli_evaluates_all_three_fictional_scenarios) ... ok
+test_complete_scenario_passes (test_example.TestSecurityScenarioRubric.test_complete_scenario_passes) ... ok
+test_missing_asset_scenario_fails (test_example.TestSecurityScenarioRubric.test_missing_asset_scenario_fails) ... ok
+test_missing_key_fails_structurally (test_example.TestSecurityScenarioRubric.test_missing_key_fails_structurally) ... ok
+test_non_dict_scenario_raises_type_error (test_example.TestSecurityScenarioRubric.test_non_dict_scenario_raises_type_error) ... ok
+test_unrelated_control_is_flagged_for_review (test_example.TestSecurityScenarioRubric.test_unrelated_control_is_flagged_for_review) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
+
+EXIT_CODE=0

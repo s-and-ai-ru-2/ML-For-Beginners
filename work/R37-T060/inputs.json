@@ -1,0 +1,28 @@
+{
+  "scenarios": [
+    {
+      "scenario_id": "S1_complete_data_quality",
+      "lesson_section": "Why data quality matters",
+      "asset": "training dataset for classical ML",
+      "threat": "poisoned_or_noisy_training_data",
+      "control": "schema_validation_and_outlier_filtering",
+      "residual_risk": "subtle label drift may still require periodic human audit"
+    },
+    {
+      "scenario_id": "S2_missing_asset",
+      "lesson_section": "Examples of applied ML",
+      "asset": "",
+      "threat": "fake_news_classifier_evasion",
+      "control": "adversarial_text_normalization",
+      "residual_risk": "novel paraphrasing can still bypass static normalization"
+    },
+    {
+      "scenario_id": "S3_unrelated_control",
+      "lesson_section": "Examples of applied ML",
+      "asset": "patient medical history predictions",
+      "threat": "unauthorized_access_to_patient_records",
+      "control": "increase_chart_font_size",
+      "residual_risk": "unencrypted records remain exposed without access controls"
+    }
+  ]
+}
