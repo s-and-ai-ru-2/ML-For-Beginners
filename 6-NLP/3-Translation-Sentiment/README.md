@@ -185,3 +185,16 @@ There are many ways to extract sentiment from text. Think of the business applic
 ## Assignment 
 
 [Poetic license](assignment.md)
+
+---
+
+## Applied Lab: Token-Budget Preflight (R37-T041)
+
+- **Lab:** [applied-labs/r37-t041/README.md](applied-labs/r37-t041/README.md)
+- **Scope & Limitations:** Deterministic local whitespace-token fixture checking prompt length against a configured budget. **Teaching approximation only** — splits on whitespace and is *not* the model's real tokenizer (e.g., BPE or SentencePiece). Requires Python 3 standard library only.
+- **Invocation:**
+  ```bash
+  python3 6-NLP/3-Translation-Sentiment/applied-labs/r37-t041/example.py
+  python3 -m unittest discover -s 6-NLP/3-Translation-Sentiment/applied-labs/r37-t041 -p "test_*.py"
+  ```
+- **Fixture & Expected Output:** Budget `3` with `"one two three four"` retains `['one', 'two', 'three']` and reports `1` removed token (`Within budget: False`); empty input `""` retains `[]`; negative budget raises `ValueError`.

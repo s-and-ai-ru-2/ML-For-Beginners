@@ -1,0 +1,8 @@
+Input:           'one two three four'
+Budget:          3
+Retained tokens: ['one', 'two', 'three']
+Removed count:   1
+Within budget:   False
+
+NOTE: This tokenizer is a teaching approximation (whitespace split),
+      not the model's real tokenizer.
