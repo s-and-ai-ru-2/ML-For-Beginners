@@ -1,0 +1,12 @@
+test_boundary_exact_five_steps_cap_and_terminal_on_fifth_step (test_example.TestFiniteStateRewardTrace) ... ok
+test_boundary_terminal_and_actions_exhausted (test_example.TestFiniteStateRewardTrace) ... ok
+test_fixture_runner_matches_contract (test_example.TestFiniteStateRewardTrace) ... ok
+test_rejects_invalid_state_and_action (test_example.TestFiniteStateRewardTrace) ... ok
+test_repeated_left_hits_step_cap_with_reward_zero (test_example.TestFiniteStateRewardTrace) ... ok
+test_right_right_reaches_terminal_with_reward_one (test_example.TestFiniteStateRewardTrace) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
+exit_code=0

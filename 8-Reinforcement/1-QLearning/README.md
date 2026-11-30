@@ -318,3 +318,14 @@ Overall, it is important to remember that the success and quality of the learnin
 
 ## Assignment 
 [A More Realistic World](assignment.md)
+
+---
+## Applied Lab: Finite-State Reward Trace (`R37-T050`)
+
+See [applied-labs/r37-t050/README.md](applied-labs/r37-t050/README.md) for a local **Python 3 standard library** example (`json`, `unittest` — no `numpy`, `rlboard.py`, or Q-table training loop) that simulates a **deterministic 3-state chain** (`0, 1, 2`) with `left`/`right` actions, terminal state `2`, reward `1` only on entry into terminal, and a 5-step episode cap.
+
+- **Prerequisite tools:** Python 3 standard library (`python3`) and a local checkout.
+- **Exact invocation (example):** `python3 8-Reinforcement/1-QLearning/applied-labs/r37-t050/example.py`
+- **Automated check:** `python3 -m unittest discover -s 8-Reinforcement/1-QLearning/applied-labs/r37-t050 -p "test_*.py"`
+- **Fixture & expected output:** From `start_state=0` with `max_steps=5`, `["right", "right"]` reaches `final_state=2`, `steps=2`, `total_reward=1`, `terminated_reason="terminal_state"`; `["left"] * 6` stops at `final_state=0`, `steps=5`, `total_reward=0`, `terminated_reason="step_cap"`.
+- **Scope & limitations:** Simulates a fixed deterministic 3-state chain only; does not run Q-table training, `rlboard.py`, or claim real hardware/trained-model behavior.

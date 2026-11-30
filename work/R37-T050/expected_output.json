@@ -1,0 +1,76 @@
+{
+  "reach_terminal": {
+    "start_state": 0,
+    "final_state": 2,
+    "total_reward": 1,
+    "steps": 2,
+    "terminated_reason": "terminal_state",
+    "trace": [
+      {
+        "step": 1,
+        "state": 0,
+        "action": "right",
+        "next_state": 1,
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 2,
+        "state": 1,
+        "action": "right",
+        "next_state": 2,
+        "reward": 1,
+        "done": true
+      }
+    ]
+  },
+  "repeated_left_cap": {
+    "start_state": 0,
+    "final_state": 0,
+    "total_reward": 0,
+    "steps": 5,
+    "terminated_reason": "step_cap",
+    "trace": [
+      {
+        "step": 1,
+        "state": 0,
+        "action": "left",
+        "next_state": 0,
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 2,
+        "state": 0,
+        "action": "left",
+        "next_state": 0,
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 3,
+        "state": 0,
+        "action": "left",
+        "next_state": 0,
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 4,
+        "state": 0,
+        "action": "left",
+        "next_state": 0,
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 5,
+        "state": 0,
+        "action": "left",
+        "next_state": 0,
+        "reward": 0,
+        "done": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "reach_terminal": {
+    "start_state": 0,
+    "actions": ["right", "right"],
+    "max_steps": 5
+  },
+  "repeated_left_cap": {
+    "start_state": 0,
+    "actions": ["left", "left", "left", "left", "left", "left"],
+    "max_steps": 5
+  }
+}

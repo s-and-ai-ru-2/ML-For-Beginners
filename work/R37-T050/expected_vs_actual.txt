@@ -1,0 +1,2 @@
+PASS: actual_output.json matches expected_output.json for reach_terminal and repeated_left_cap.
+example.py exit_code=0

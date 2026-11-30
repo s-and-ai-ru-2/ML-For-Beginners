@@ -1,0 +1,60 @@
+test_boundary_exact_five_steps_cap_and_terminal_on_fifth_step (test_example.TestFiniteStateRewardTrace) ... FAIL
+test_boundary_terminal_and_actions_exhausted (test_example.TestFiniteStateRewardTrace) ... FAIL
+test_fixture_runner_matches_contract (test_example.TestFiniteStateRewardTrace) ... FAIL
+test_rejects_invalid_state_and_action (test_example.TestFiniteStateRewardTrace) ... FAIL
+test_repeated_left_hits_step_cap_with_reward_zero (test_example.TestFiniteStateRewardTrace) ... FAIL
+test_right_right_reaches_terminal_with_reward_one (test_example.TestFiniteStateRewardTrace) ... FAIL
+
+======================================================================
+FAIL: test_boundary_exact_five_steps_cap_and_terminal_on_fifth_step (test_example.TestFiniteStateRewardTrace)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/8-Reinforcement/1-QLearning/applied-labs/r37-t050/test_example.py", line 25, in test_boundary_exact_five_steps_cap_and_terminal_on_fifth_step
+    self.assertEqual(exact_cap["steps"], 5)
+AssertionError: 0 != 5
+
+======================================================================
+FAIL: test_boundary_terminal_and_actions_exhausted (test_example.TestFiniteStateRewardTrace)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/8-Reinforcement/1-QLearning/applied-labs/r37-t050/test_example.py", line 41, in test_boundary_terminal_and_actions_exhausted
+    self.assertEqual(start_terminal["total_reward"], 0)
+AssertionError: 99 != 0
+
+======================================================================
+FAIL: test_fixture_runner_matches_contract (test_example.TestFiniteStateRewardTrace)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/8-Reinforcement/1-QLearning/applied-labs/r37-t050/test_example.py", line 52, in test_fixture_runner_matches_contract
+    self.assertEqual(scenarios["reach_terminal"]["total_reward"], 1)
+AssertionError: 99 != 1
+
+======================================================================
+FAIL: test_rejects_invalid_state_and_action (test_example.TestFiniteStateRewardTrace)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/8-Reinforcement/1-QLearning/applied-labs/r37-t050/test_example.py", line 63, in test_rejects_invalid_state_and_action
+    run_episode(["right"], start_state=-1)
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_repeated_left_hits_step_cap_with_reward_zero (test_example.TestFiniteStateRewardTrace)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/8-Reinforcement/1-QLearning/applied-labs/r37-t050/test_example.py", line 18, in test_repeated_left_hits_step_cap_with_reward_zero
+    self.assertEqual(result["final_state"], 0)
+AssertionError: -1 != 0
+
+======================================================================
+FAIL: test_right_right_reaches_terminal_with_reward_one (test_example.TestFiniteStateRewardTrace)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/8-Reinforcement/1-QLearning/applied-labs/r37-t050/test_example.py", line 11, in test_right_right_reaches_terminal_with_reward_one
+    self.assertEqual(result["final_state"], 2)
+AssertionError: -1 != 2
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+FAILED (failures=6)
+exit_code=1
