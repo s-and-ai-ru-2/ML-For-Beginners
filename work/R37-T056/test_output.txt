@@ -1,0 +1,20 @@
+test_argument_order_matters (test_example.BoundaryCases.test_argument_order_matters) ... ok
+test_no_positive_predictions_precision_zero (test_example.BoundaryCases.test_no_positive_predictions_precision_zero) ... ok
+test_no_positive_true_labels_recall_zero (test_example.BoundaryCases.test_no_positive_true_labels_recall_zero) ... ok
+test_perfect_classifier (test_example.BoundaryCases.test_perfect_classifier) ... ok
+test_policy_lives_in_one_place (test_example.BoundaryCases.test_policy_lives_in_one_place) ... ok
+test_length_mismatch (test_example.FailureCases.test_length_mismatch) ... ok
+test_non_binary_label (test_example.FailureCases.test_non_binary_label) ... ok
+test_before_after_equivalence (test_example.NormalCases.test_before_after_equivalence) ... ok
+test_fixture_baseline (test_example.NormalCases.test_fixture_baseline) ... ok
+test_fixture_refactored (test_example.NormalCases.test_fixture_refactored) ... ok
+test_correct_implementations_pass_check (test_example.WrongResultsAreCaught.test_correct_implementations_pass_check) ... ok
+test_swapped_arguments_caught_by_asymmetric_case (test_example.WrongResultsAreCaught.test_swapped_arguments_caught_by_asymmetric_case) ... ok
+test_swapped_arguments_not_caught_by_symmetric_fixture (test_example.WrongResultsAreCaught.test_swapped_arguments_not_caught_by_symmetric_fixture) ... ok
+test_wrong_denominator_detected (test_example.WrongResultsAreCaught.test_wrong_denominator_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK
+exit=0

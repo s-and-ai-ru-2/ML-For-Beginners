@@ -312,3 +312,14 @@ While this lesson just touched on the utility of creating a recommendation syste
 ## Assignment 
 
 [Build a new recommender](assignment.md)
+
+## Applied lab: scoring a binary classifier (local example)
+
+A small standard-library example shows how confusion-matrix counts, precision
+and recall are computed, with an explicit policy for zero denominators.
+See [applied-labs/r37-t056](./applied-labs/r37-t056/README.md).
+
+- Run: `python3 4-Classification/4-Applied/applied-labs/r37-t056/example.py`
+- Fixture: `y_true=[1,1,0,0]`, `y_pred=[1,0,1,0]`
+- Expected: `{'tp': 1, 'fn': 1, 'fp': 1, 'tn': 1, 'precision': 0.5, 'recall': 0.5}`
+- Scope: toy labels only. It does not evaluate the ONNX model in this lesson.
