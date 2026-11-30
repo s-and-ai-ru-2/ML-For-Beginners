@@ -50,3 +50,15 @@ Expected output:
   synonyms is flagged for review. Flagged means "look at this", not "wrong".
 - Three fictional scenarios; no real systems, data, hardware, cloud service,
   or trained-model performance is involved or claimed.
+
+## Which part of the lesson each fixture relates to
+The lesson ("Pre-building tasks > Data", "Visualize your data", "Evaluate the
+model") asks learners to collect data with care, watch for bias and unbalanced
+data, and check for quality-degrading issues. The lesson does not use
+asset/threat/control vocabulary; the mapping below is this example's framing.
+
+| fixture | lesson section it relates to |
+|---------|------------------------------|
+| complete | Data > Collect data (care with sources, documenting origin) |
+| missing_asset | Data > Prepare data and Evaluate the model (label quality degrades the model) |
+| unrelated_control | Data > Collect data and Visualize your data (bias, unbalanced data) |
