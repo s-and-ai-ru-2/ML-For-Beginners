@@ -1,0 +1,14 @@
+test_empty_input (test_example.TestPreflight.test_empty_input) ... ok
+test_exact_boundary_not_truncated (test_example.TestPreflight.test_exact_boundary_not_truncated) ... ok
+test_main_example (test_example.TestPreflight.test_main_example) ... ok
+test_negative_budget_rejected (test_example.TestPreflight.test_negative_budget_rejected) ... ok
+test_non_integer_budget_rejected (test_example.TestPreflight.test_non_integer_budget_rejected) ... ok
+test_non_string_text_rejected (test_example.TestPreflight.test_non_string_text_rejected) ... ok
+test_under_budget (test_example.TestPreflight.test_under_budget) ... ok
+test_whitespace_only (test_example.TestPreflight.test_whitespace_only) ... ok
+test_zero_budget (test_example.TestPreflight.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK

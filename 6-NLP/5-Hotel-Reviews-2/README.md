@@ -373,3 +373,7 @@ Take [this Learn module](https://docs.microsoft.com/en-us/learn/modules/classify
 ## Assignment 
 
 [Try a different dataset](assignment.md)
+
+## Applied lab: token-budget preflight (teaching approximation)
+
+See [applied-labs/r37-t052](applied-labs/r37-t052/README.md). It checks a whitespace-token count against a budget and reports retained and removed tokens. This is a local simulation only; the whitespace tokenizer is not a real model tokenizer.
