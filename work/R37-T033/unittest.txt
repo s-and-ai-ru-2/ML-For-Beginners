@@ -1,0 +1,22 @@
+test_compare_reports_all_agree (test_example.TestCompareApproaches) ... ok
+test_grid_agreement_on_several_centroid_pairs (test_example.TestCompareApproaches) ... ok
+test_table_matches_both_approaches (test_example.TestCompareApproaches) ... ok
+test_last_centroid_tie_rule_is_caught (test_example.TestDeliberatelyWrong) ... ok
+test_manhattan_distance_is_caught (test_example.TestDeliberatelyWrong) ... ok
+test_planted_wrong_table_entry_exits_nonzero (test_example.TestFreshProcess) ... ok
+test_script_exits_zero (test_example.TestFreshProcess) ... ok
+test_1d_point_rejected (test_example.TestInvalid) ... ok
+test_3d_point_rejected (test_example.TestInvalid) ... ok
+test_bad_centroid_rejected (test_example.TestInvalid) ... ok
+test_empty_points_is_empty_result (test_example.TestInvalid) ... ok
+test_no_centroids_rejected (test_example.TestInvalid) ... ok
+test_non_numeric_rejected (test_example.TestInvalid) ... ok
+test_tie_goes_to_first_centroid (test_example.TestWorkedCase) ... ok
+test_worked_case_bisector (test_example.TestWorkedCase) ... ok
+test_worked_case_direct (test_example.TestWorkedCase) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.026s
+
+OK
+exit code: 0
