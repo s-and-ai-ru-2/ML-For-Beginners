@@ -1,0 +1,26 @@
+[
+  {
+    "id": "scenario-1-expert-systems",
+    "lesson_section": "1980s Expert systems",
+    "asset": "Medical diagnosis rule base and inference engine",
+    "threat": "Unauthorized rule tampering corrupts deduced facts",
+    "control": "Cryptographic rule signing and audit log for rule updates",
+    "residual_risk": "Approved but flawed clinical rules still require human review"
+  },
+  {
+    "id": "scenario-2-missing-asset",
+    "lesson_section": "1956 - 1974: The golden years (ELIZA)",
+    "asset": "",
+    "threat": "Users mistake simulated therapist responses for clinical advice",
+    "control": "Display clear simulated-bot disclaimer before each session",
+    "residual_risk": "Users may still over-trust responses despite disclaimer"
+  },
+  {
+    "id": "scenario-3-unrelated-control",
+    "lesson_section": "Now (Modern ML and human-rights risks)",
+    "asset": "Public-facing sentiment classification dataset",
+    "threat": "Privacy leakage of personal records in training data",
+    "control": "Install uninterruptible power supply in server closet",
+    "residual_risk": "Personal records remain exposed to membership inference"
+  }
+]

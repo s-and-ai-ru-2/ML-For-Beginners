@@ -1,0 +1,13 @@
+test_baseline_and_refactored_equivalence_on_fixture (test_example.TestSecurityScenarioRubric) ... ok
+test_baseline_and_refactored_equivalence_on_variants (test_example.TestSecurityScenarioRubric) ... ok
+test_boundary_whitespace_and_missing_key_fail (test_example.TestSecurityScenarioRubric) ... ok
+test_complete_scenario_passes (test_example.TestSecurityScenarioRubric) ... ok
+test_extracted_alignment_responsibility (test_example.TestSecurityScenarioRubric) ... ok
+test_missing_asset_fails (test_example.TestSecurityScenarioRubric) ... ok
+test_unrelated_control_flagged_for_review (test_example.TestSecurityScenarioRubric) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
+exit_code=0

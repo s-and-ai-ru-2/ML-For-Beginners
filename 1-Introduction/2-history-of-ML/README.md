@@ -148,3 +148,14 @@ Here are items to watch and listen to:
 ## Assignment
 
 [Create a timeline](assignment.md)
+
+---
+## Applied Lab: Security-Scenario Rubric (`R37-T046`)
+
+See [applied-labs/r37-t046/README.md](applied-labs/r37-t046/README.md) for a local **Python 3 standard library** example (`json`, `re`, `unittest` — no external packages, models, or cloud services) that encodes three **fictional/simulated** historical ML scenarios (`asset`, `threat`, `control`, `residual_risk`) and checks structural rubric completeness while leaving explanation quality to human review.
+
+- **Prerequisite tools:** Python 3 standard library (`python3`) and a local checkout.
+- **Exact invocation (example):** `python3 1-Introduction/2-history-of-ML/applied-labs/r37-t046/example.py`
+- **Automated check:** `python3 -m unittest discover -s 1-Introduction/2-history-of-ML/applied-labs/r37-t046 -p "test_*.py"`
+- **Fixture & expected output:** Evaluates `FIXTURE_SCENARIOS` (3 fictional scenarios): `scenario-1-expert-systems` -> `PASS` (`alignment_ok: true`), `scenario-2-missing-asset` -> `FAIL` (`missing_fields: ["asset"]`), and `scenario-3-unrelated-control` -> `REVIEW` (`alignment_ok: false`); all entries return `requires_human_review: true`.
+- **Scope & limitations:** Simulated grading fixture using deterministic lexical overlap only; no external models, cloud services, real hardware, or semantic grading of control rationale are performed.

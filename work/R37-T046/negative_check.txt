@@ -1,0 +1,100 @@
+test_baseline_and_refactored_equivalence_on_fixture (test_example.TestSecurityScenarioRubric) ... FAIL
+test_baseline_and_refactored_equivalence_on_variants (test_example.TestSecurityScenarioRubric) ... FAIL
+test_boundary_whitespace_and_missing_key_fail (test_example.TestSecurityScenarioRubric) ... FAIL
+test_complete_scenario_passes (test_example.TestSecurityScenarioRubric) ... FAIL
+test_extracted_alignment_responsibility (test_example.TestSecurityScenarioRubric) ... ok
+test_missing_asset_fails (test_example.TestSecurityScenarioRubric) ... FAIL
+test_unrelated_control_flagged_for_review (test_example.TestSecurityScenarioRubric) ... FAIL
+
+======================================================================
+FAIL: test_baseline_and_refactored_equivalence_on_fixture (test_example.TestSecurityScenarioRubric)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/1-Introduction/2-history-of-ML/applied-labs/r37-t046/test_example.py", line 52, in test_baseline_and_refactored_equivalence_on_fixture
+    self.assertEqual(baseline_results, refactored_results)
+AssertionError: Lists differ: [{'id': 'scenario-1-expert-systems', 'status': 'PA[573 chars]ew'}] != [{'id': 'bad', 'status': 'WRONG', 'missing_fields'[335 chars]ng'}]
+
+First differing element 0:
+{'id': 'scenario-1-expert-systems', 'status': 'PA[159 chars]ity'}
+{'id': 'bad', 'status': 'WRONG', 'missing_fields'[74 chars]ong'}
+
+Diff is 1505 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_baseline_and_refactored_equivalence_on_variants (test_example.TestSecurityScenarioRubric)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/1-Introduction/2-history-of-ML/applied-labs/r37-t046/test_example.py", line 78, in test_baseline_and_refactored_equivalence_on_variants
+    self.assertEqual(
+AssertionError: {'id': 'variant-missing-key', 'status': 'FAIL', '[131 chars]set'} != {'id': 'bad', 'status': 'WRONG', 'missing_fields'[74 chars]ong'}
+  {'alignment_ok': False,
+-  'id': 'variant-missing-key',
++  'id': 'bad',
+-  'missing_fields': ['asset'],
+?                     -------
+
++  'missing_fields': [],
+-  'reason': 'Missing or empty required field(s): asset',
++  'reason': 'wrong',
+-  'requires_human_review': True,
+?                           ^^^
+
++  'requires_human_review': False,
+?                           ^^^^
+
+-  'status': 'FAIL'}
+?             ^^^^
+
++  'status': 'WRONG'}
+?             ^^^^^
+
+
+======================================================================
+FAIL: test_boundary_whitespace_and_missing_key_fail (test_example.TestSecurityScenarioRubric)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/1-Introduction/2-history-of-ML/applied-labs/r37-t046/test_example.py", line 92, in test_boundary_whitespace_and_missing_key_fail
+    self.assertEqual(result["status"], "FAIL")
+AssertionError: 'WRONG' != 'FAIL'
+- WRONG
++ FAIL
+
+
+======================================================================
+FAIL: test_complete_scenario_passes (test_example.TestSecurityScenarioRubric)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/1-Introduction/2-history-of-ML/applied-labs/r37-t046/test_example.py", line 17, in test_complete_scenario_passes
+    self.assertEqual(result["status"], "PASS")
+AssertionError: 'WRONG' != 'PASS'
+- WRONG
++ PASS
+
+
+======================================================================
+FAIL: test_missing_asset_fails (test_example.TestSecurityScenarioRubric)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/1-Introduction/2-history-of-ML/applied-labs/r37-t046/test_example.py", line 24, in test_missing_asset_fails
+    self.assertEqual(result["status"], "FAIL")
+AssertionError: 'WRONG' != 'FAIL'
+- WRONG
++ FAIL
+
+
+======================================================================
+FAIL: test_unrelated_control_flagged_for_review (test_example.TestSecurityScenarioRubric)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/1-Introduction/2-history-of-ML/applied-labs/r37-t046/test_example.py", line 30, in test_unrelated_control_flagged_for_review
+    self.assertEqual(result["status"], "REVIEW")
+AssertionError: 'WRONG' != 'REVIEW'
+- WRONG
++ REVIEW
+
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+FAILED (failures=6)
+exit_code=1

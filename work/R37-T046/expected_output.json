@@ -1,0 +1,28 @@
+[
+  {
+    "id": "scenario-1-expert-systems",
+    "status": "PASS",
+    "missing_fields": [],
+    "alignment_ok": true,
+    "requires_human_review": true,
+    "reason": "Structural rubric passed; human review still judges explanation quality"
+  },
+  {
+    "id": "scenario-2-missing-asset",
+    "status": "FAIL",
+    "missing_fields": [
+      "asset"
+    ],
+    "alignment_ok": false,
+    "requires_human_review": true,
+    "reason": "Missing or empty required field(s): asset"
+  },
+  {
+    "id": "scenario-3-unrelated-control",
+    "status": "REVIEW",
+    "missing_fields": [],
+    "alignment_ok": false,
+    "requires_human_review": true,
+    "reason": "Control appears unrelated to the named threat; flagged for human review"
+  }
+]
