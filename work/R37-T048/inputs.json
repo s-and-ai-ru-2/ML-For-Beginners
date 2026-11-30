@@ -1,0 +1,21 @@
+{
+  "invalid_duplicate_fixture": [
+    {"timestamp": "2024-01-01T00:00:00", "load": 2400.0},
+    {"timestamp": "2024-01-01T01:00:00", "load": 2425.0},
+    {"timestamp": "2024-01-01T01:00:00", "load": 2450.0},
+    {"timestamp": "2024-01-01T03:00:00", "load": 2475.0},
+    {"timestamp": "2024-01-01T04:00:00", "load": 2500.0}
+  ],
+  "valid_shuffled_ten_point_fixture": [
+    {"timestamp": "2024-01-01T05:00:00", "load": 2525.0},
+    {"timestamp": "2024-01-01T00:00:00", "load": 2400.0},
+    {"timestamp": "2024-01-01T09:00:00", "load": 2625.0},
+    {"timestamp": "2024-01-01T02:00:00", "load": 2450.0},
+    {"timestamp": "2024-01-01T07:00:00", "load": 2575.0},
+    {"timestamp": "2024-01-01T01:00:00", "load": 2425.0},
+    {"timestamp": "2024-01-01T08:00:00", "load": 2600.0},
+    {"timestamp": "2024-01-01T03:00:00", "load": 2475.0},
+    {"timestamp": "2024-01-01T06:00:00", "load": 2550.0},
+    {"timestamp": "2024-01-01T04:00:00", "load": 2500.0}
+  ]
+}

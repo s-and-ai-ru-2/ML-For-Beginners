@@ -1,0 +1,19 @@
+{
+  "failure_case": {
+    "raised": true,
+    "error_type": "ValueError",
+    "message": "duplicate timestamp rejected: 2024-01-01T01:00:00",
+    "explanation": "Duplicate timestamps make forecast-origin ordering ambiguous and must be rejected before splitting."
+  },
+  "recovery_case": {
+    "input_count": 10,
+    "counts": {
+      "train": 6,
+      "validation": 2,
+      "test": 2
+    },
+    "train_last_ts": "2024-01-01T05:00:00",
+    "validation_first_ts": "2024-01-01T06:00:00",
+    "test_first_ts": "2024-01-01T08:00:00"
+  }
+}

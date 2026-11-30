@@ -183,3 +183,14 @@ Although we won't cover them here, neural networks are sometimes used to enhance
 ## Assignment
 
 [Visualize some more time series](assignment.md)
+
+---
+## Applied Lab: Chronological Evaluation Split (`R37-T048`)
+
+See [applied-labs/r37-t048/README.md](applied-labs/r37-t048/README.md) for a local **Python 3 standard library** example (`datetime`, `json`, `unittest` — no `pandas` or external data download) that validates unique timestamps, sorts **synthetic/simulated** observations chronologically, splits them 60/20/20, and demonstrates failure and recovery.
+
+- **Prerequisite tools:** Python 3 standard library (`python3`) and a local checkout.
+- **Exact invocation (example):** `python3 7-TimeSeries/1-Introduction/applied-labs/r37-t048/example.py`
+- **Automated check:** `python3 -m unittest discover -s 7-TimeSeries/1-Introduction/applied-labs/r37-t048 -p "test_*.py"`
+- **Fixture & expected output:** A 5-observation invalid fixture with duplicate timestamp `2024-01-01T01:00:00` raises `ValueError`; recovery on a shuffled 10-observation hourly fixture (`2024-01-01T00:00:00`–`09:00:00`) sorts chronologically and returns `6 train, 2 validation, 2 test` (`train_last_ts="2024-01-01T05:00:00"`, `validation_first_ts="2024-01-01T06:00:00"`, `test_first_ts="2024-01-01T08:00:00"`) with no future leakage.
+- **Scope & limitations:** Uses small synthetic fixtures only; does not download GEFCom2014 data, resample irregular intervals, or fit real forecasting models.

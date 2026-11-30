@@ -1,0 +1,12 @@
+test_boundary_five_observations_yield_3_1_1 (test_example.TestChronologicalSplit) ... ok
+test_duplicate_timestamps_rejected (test_example.TestChronologicalSplit) ... ok
+test_failure_and_recovery_flow (test_example.TestChronologicalSplit) ... ok
+test_missing_and_invalid_inputs_rejected (test_example.TestChronologicalSplit) ... ok
+test_shuffled_input_is_sorted_first (test_example.TestChronologicalSplit) ... ok
+test_ten_ordered_observations_yield_6_2_2 (test_example.TestChronologicalSplit) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
+exit_code=0

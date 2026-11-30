@@ -1,0 +1,54 @@
+test_boundary_five_observations_yield_3_1_1 (test_example.TestChronologicalSplit) ... FAIL
+test_duplicate_timestamps_rejected (test_example.TestChronologicalSplit) ... FAIL
+test_failure_and_recovery_flow (test_example.TestChronologicalSplit) ... ERROR
+test_missing_and_invalid_inputs_rejected (test_example.TestChronologicalSplit) ... FAIL
+test_shuffled_input_is_sorted_first (test_example.TestChronologicalSplit) ... ok
+test_ten_ordered_observations_yield_6_2_2 (test_example.TestChronologicalSplit) ... FAIL
+
+======================================================================
+ERROR: test_failure_and_recovery_flow (test_example.TestChronologicalSplit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/7-TimeSeries/1-Introduction/applied-labs/r37-t048/test_example.py", line 71, in test_failure_and_recovery_flow
+    outcome = demonstrate_failure_and_recovery()
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/7-TimeSeries/1-Introduction/applied-labs/r37-t048/example.py", line 113, in demonstrate_failure_and_recovery
+    "train_last_ts": split["train"][-1]["timestamp"],
+IndexError: list index out of range
+
+======================================================================
+FAIL: test_boundary_five_observations_yield_3_1_1 (test_example.TestChronologicalSplit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/7-TimeSeries/1-Introduction/applied-labs/r37-t048/test_example.py", line 35, in test_boundary_five_observations_yield_3_1_1
+    self.assertEqual(len(split["train"]), 3)
+AssertionError: 0 != 3
+
+======================================================================
+FAIL: test_duplicate_timestamps_rejected (test_example.TestChronologicalSplit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/7-TimeSeries/1-Introduction/applied-labs/r37-t048/test_example.py", line 48, in test_duplicate_timestamps_rejected
+    chronological_split(dup)
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_missing_and_invalid_inputs_rejected (test_example.TestChronologicalSplit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/7-TimeSeries/1-Introduction/applied-labs/r37-t048/test_example.py", line 59, in test_missing_and_invalid_inputs_rejected
+    chronological_split(missing)
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_ten_ordered_observations_yield_6_2_2 (test_example.TestChronologicalSplit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/7-TimeSeries/1-Introduction/applied-labs/r37-t048/test_example.py", line 16, in test_ten_ordered_observations_yield_6_2_2
+    self.assertEqual(len(split["train"]), 6)
+AssertionError: 0 != 6
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+FAILED (failures=4, errors=1)
+exit_code=1
