@@ -284,3 +284,19 @@ Take a look at the many ways to visualize data. Make a list of the various libra
 ## Assignment
 
 [Exploring visualization](assignment.md)
+
+## Applied example: MAE and RMSE with invalid-data failure and recovery (local, simulated)
+
+This small standard-library example computes MAE and RMSE from paired values
+and shows what happens with mismatched lengths, empty input and a missing
+value, then recovers on the next valid input. See
+[applied-labs/r37-t038](./applied-labs/r37-t038/README.md).
+
+- Invocation: `python3 2-Regression/2-Data/applied-labs/r37-t038/example.py`
+- Fixture: `truth=[1,2,3]`, `prediction=[1,3,2]` plus invalid cases (hand-written values, no model)
+- Expected output for the valid case: `MAE=0.666667 RMSE=0.816497`
+  (MAE = 2/3, RMSE = sqrt(2/3)); identical arrays give 0 for both
+- Invalid cases raise an error that names the problem (for example
+  `prediction[1] is missing (None)`); the next valid input works normally
+- Limits: simulated fixture; MAE and RMSE only; says nothing about real
+  trained-model performance. Prerequisites: Python 3 only.
