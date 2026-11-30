@@ -1,0 +1,19 @@
+{
+  "batches": [
+    {
+      "name": "baseline_balanced",
+      "y_true": [1, 1, 0, 0],
+      "y_pred": [1, 0, 1, 0]
+    },
+    {
+      "name": "invalid_missing_data",
+      "y_true": [1, null, 0],
+      "y_pred": [1, 0, 0]
+    },
+    {
+      "name": "recovery_no_positive_predictions",
+      "y_true": [1, 0, 0],
+      "y_pred": [0, 0, 0]
+    }
+  ]
+}
