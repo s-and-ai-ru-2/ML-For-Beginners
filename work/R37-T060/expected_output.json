@@ -1,0 +1,33 @@
+{
+  "note": "fictional teaching scenarios; structural rubric check only (human review judges explanations)",
+  "results": [
+    {
+      "scenario_id": "S1_complete_data_quality",
+      "status": "pass",
+      "passed": true,
+      "flagged_for_review": false,
+      "issues": [],
+      "scope_note": "structural rubric only (required fields and threat-control mapping); human review judges explanation quality"
+    },
+    {
+      "scenario_id": "S2_missing_asset",
+      "status": "fail",
+      "passed": false,
+      "flagged_for_review": false,
+      "issues": [
+        "missing or empty required field: asset"
+      ],
+      "scope_note": "structural rubric only (required fields and threat-control mapping); human review judges explanation quality"
+    },
+    {
+      "scenario_id": "S3_unrelated_control",
+      "status": "flagged_for_review",
+      "passed": false,
+      "flagged_for_review": true,
+      "issues": [
+        "control 'increase_chart_font_size' is unrelated to threat 'unauthorized_access_to_patient_records'; flagged for human review"
+      ],
+      "scope_note": "structural rubric only (required fields and threat-control mapping); human review judges explanation quality"
+    }
+  ]
+}

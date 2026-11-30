@@ -130,6 +130,22 @@ Machine learning automates the process of pattern-discovery by finding meaningfu
 
 In the near future, understanding the basics of machine learning is going to be a must for people from any domain due to its widespread adoption.
 
+## Applied Lab: Security-Scenario Rubric (`R37-T060`)
+
+See [applied-labs/r37-t060/README.md](applied-labs/r37-t060/README.md) for a local Python 3 standard-library rubric checker over three fictional scenarios tied to *"Why data quality matters"* and *"Examples of applied ML"*, encoded with `asset`, `threat`, `control`, and `residual_risk` fields.
+
+- **Scope and limitation**: Fictional teaching scenarios only. The automated checker verifies only the structural rubric (required fields and static threat-control alignment); human review judges the explanation itself.
+- **Fixtures & expected outcomes**:
+  - `S1_complete_data_quality` -> `pass`
+  - `S2_missing_asset` (empty `asset`) -> `fail`
+  - `S3_unrelated_control` (`increase_chart_font_size` for `unauthorized_access_to_patient_records`) -> `flagged_for_review`
+- **Invocation** (from repo root):
+
+```bash
+python3 1-Introduction/1-intro-to-ML/applied-labs/r37-t060/example.py
+python3 -m unittest discover -s 1-Introduction/1-intro-to-ML/applied-labs/r37-t060 -p "test_*.py"
+```
+
 ---
 # 🚀 Challenge
 
