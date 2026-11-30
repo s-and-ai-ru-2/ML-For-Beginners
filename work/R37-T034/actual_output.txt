@@ -1,0 +1,31 @@
+worked case: text='one two three four' budget=3
+     input: text='one two three four', budget=3
+  tokenize: tokens=['one', 'two', 'three', 'four'], count=4
+   compare: count=4, budget=3, over_budget=True
+  truncate: retained=['one', 'two', 'three'], removed=['four']
+    report: retained=['one', 'two', 'three'], removed=['four'], removed_count=1, truncated=True
+  invariants: OK
+empty input: text='' budget=3
+     input: text='', budget=3
+  tokenize: tokens=[], count=0
+   compare: count=0, budget=3, over_budget=False
+  truncate: retained=[], removed=[]
+    report: retained=[], removed=[], removed_count=0, truncated=False
+  invariants: OK
+exactly at budget: text='one two three' budget=3
+     input: text='one two three', budget=3
+  tokenize: tokens=['one', 'two', 'three'], count=3
+   compare: count=3, budget=3, over_budget=False
+  truncate: retained=['one', 'two', 'three'], removed=[]
+    report: retained=['one', 'two', 'three'], removed=[], removed_count=0, truncated=False
+  invariants: OK
+budget zero: text='one two' budget=0
+     input: text='one two', budget=0
+  tokenize: tokens=['one', 'two'], count=2
+   compare: count=2, budget=0, over_budget=True
+  truncate: retained=[], removed=['one', 'two']
+    report: retained=[], removed=['one', 'two'], removed_count=2, truncated=True
+  invariants: OK
+negative budget: rejected (budget must be >= 0, got -1)
+OK: 4 cases, all invariants hold
+exit code: 0

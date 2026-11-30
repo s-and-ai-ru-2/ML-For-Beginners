@@ -1,0 +1,22 @@
+test_bad_types_rejected (test_example.TestBoundaries) ... ok
+test_budget_zero_retains_none (test_example.TestBoundaries) ... ok
+test_exactly_at_budget_not_truncated (test_example.TestBoundaries) ... ok
+test_one_over_budget_truncated (test_example.TestBoundaries) ... ok
+test_whitespace_only_is_empty (test_example.TestBoundaries) ... ok
+test_lost_token_breaks_I1 (test_example.TestDeliberatelyWrong) ... ok
+test_off_by_one_budget_breaks_I2 (test_example.TestDeliberatelyWrong) ... ok
+test_result_not_matching_trace_breaks_I4 (test_example.TestDeliberatelyWrong) ... ok
+test_broken_truncation_exits_nonzero (test_example.TestFreshProcess) ... ok
+test_script_exits_zero (test_example.TestFreshProcess) ... ok
+test_intermediate_states_worked_case (test_example.TestTrace) ... ok
+test_invariants_hold_across_many_inputs (test_example.TestTrace) ... ok
+test_trace_has_every_step_in_order (test_example.TestTrace) ... ok
+test_budget_3_four_words (test_example.TestWorkedCase) ... ok
+test_empty_input_retains_none (test_example.TestWorkedCase) ... ok
+test_negative_budget_rejected (test_example.TestWorkedCase) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.026s
+
+OK
+exit code: 0
