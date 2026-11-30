@@ -1,0 +1,87 @@
+{
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/python3 -m unittest discover -s 6-NLP/1-Introduction-to-NLP/applied-labs/r37-t039 -p test_*.py",
+  "inputs": {
+    "cases": [
+      {
+        "name": "basic",
+        "text": "one two three four",
+        "budget": 3
+      },
+      {
+        "name": "empty",
+        "text": "",
+        "budget": 3
+      },
+      {
+        "name": "zero_budget",
+        "text": "one two",
+        "budget": 0
+      },
+      {
+        "name": "negative_budget",
+        "text": "one two three four",
+        "budget": -1
+      },
+      {
+        "name": "recovered",
+        "text": "one two three four",
+        "budget": 3
+      }
+    ],
+    "compare_text": "the cat sat on the mat and slept",
+    "compare_budgets": [
+      2,
+      4,
+      8
+    ]
+  },
+  "expected": [
+    "tokenizer: whitespace split (teaching approximation, not a real model tokenizer)",
+    "basic: budget=3 total=4 retained=['one', 'two', 'three'] removed=1 truncated=True",
+    "empty: budget=3 total=0 retained=[] removed=0 truncated=False",
+    "zero_budget: budget=0 total=2 retained=[] removed=2 truncated=True",
+    "negative_budget: ERROR budget must be a non-negative integer, got -1",
+    "recovered: budget=3 total=4 retained=['one', 'two', 'three'] removed=1 truncated=True",
+    "compare budget=2: retained=2 removed=6 retention_ratio=0.250",
+    "compare budget=4: retained=4 removed=4 retention_ratio=0.500",
+    "compare budget=8: retained=8 removed=0 retention_ratio=1.000"
+  ],
+  "actual": [
+    "tokenizer: whitespace split (teaching approximation, not a real model tokenizer)",
+    "basic: budget=3 total=4 retained=['one', 'two', 'three'] removed=1 truncated=True",
+    "empty: budget=3 total=0 retained=[] removed=0 truncated=False",
+    "zero_budget: budget=0 total=2 retained=[] removed=2 truncated=True",
+    "negative_budget: ERROR budget must be a non-negative integer, got -1",
+    "recovered: budget=3 total=4 retained=['one', 'two', 'three'] removed=1 truncated=True",
+    "compare budget=2: retained=2 removed=6 retention_ratio=0.250",
+    "compare budget=4: retained=4 removed=4 retention_ratio=0.500",
+    "compare budget=8: retained=8 removed=0 retention_ratio=1.000"
+  ],
+  "actual_equals_expected": true,
+  "comparison": [
+    {
+      "budget": 2,
+      "retained_count": 2,
+      "removed": 6,
+      "retention_ratio": 0.25
+    },
+    {
+      "budget": 4,
+      "retained_count": 4,
+      "removed": 4,
+      "retention_ratio": 0.5
+    },
+    {
+      "budget": 8,
+      "retained_count": 8,
+      "removed": 0,
+      "retention_ratio": 1.0
+    }
+  ],
+  "recovered_equals_basic": true,
+  "tests_run": 17,
+  "real_exit_code": 0,
+  "mutant_exit_code": 1
+}

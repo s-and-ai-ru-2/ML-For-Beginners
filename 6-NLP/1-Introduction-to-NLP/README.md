@@ -163,3 +163,20 @@ Take a look at the references below as further reading opportunities.
 ## Assignment 
 
 [Search for a bot](assignment.md)
+
+## Applied example: prompt-length preflight with a token budget (local, simulated)
+
+This small standard-library example splits text on whitespace (a teaching
+approximation, not a real model's tokenizer), keeps only the first `budget`
+tokens, and reports what was retained and removed. See
+[applied-labs/r37-t039](./applied-labs/r37-t039/README.md).
+
+- Invocation: `python3 6-NLP/1-Introduction-to-NLP/applied-labs/r37-t039/example.py`
+- Fixture: budget 3 on `"one two three four"` (hand-written text, no model)
+- Expected output for that case:
+  `retained=['one', 'two', 'three'] removed=1 truncated=True`; empty input retains
+  nothing; a negative budget is rejected
+- Comparison: budgets 2, 4 and 8 on one 8-token prompt give retention ratios
+  0.250, 0.500 and 1.000
+- Limits: simulated fixture; whitespace tokens differ from real model tokens;
+  says nothing about real model cost or accuracy. Prerequisites: Python 3 only.

@@ -1,0 +1,105 @@
+...FFF....F.FF.F.
+======================================================================
+FAIL: test_retained_is_ordered_prefix (test_example.TestBoundary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmplcxa1ny5/test_example.py", line 89, in test_retained_is_ordered_prefix
+    self.assertEqual(r["retained"], tokens[:b])
+AssertionError: Lists differ: ['the'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'the'
+
+- ['the']
++ []
+
+======================================================================
+FAIL: test_whitespace_variants (test_example.TestBoundary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmplcxa1ny5/test_example.py", line 76, in test_whitespace_variants
+    self.assertEqual(r["retained"], ["one", "two"])
+AssertionError: Lists differ: ['one', 'two', 'three'] != ['one', 'two']
+
+First list contains 1 additional elements.
+First extra element 2:
+'three'
+
+- ['one', 'two', 'three']
+?              ---------
+
++ ['one', 'two']
+
+======================================================================
+FAIL: test_zero_budget (test_example.TestBoundary)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmplcxa1ny5/test_example.py", line 59, in test_zero_budget
+    self.assertEqual((r["retained"], r["removed"]), ([], 2))
+AssertionError: Tuples differ: (['one'], 1) != ([], 2)
+
+First differing element 0:
+['one']
+[]
+
+- (['one'], 1)
++ ([], 2)
+
+======================================================================
+FAIL: test_cli_output_matches_readme (test_example.TestNormal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmplcxa1ny5/test_example.py", line 39, in test_cli_output_matches_readme
+    self.assertEqual(out, (
+AssertionError: "toke[128 chars]hree', 'four'] removed=0 truncated=False\nempt[480 chars]00\n" != "toke[128 chars]hree'] removed=1 truncated=True\nempty: budget[457 chars]00\n"
+Diff is 1760 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_exact_example (test_example.TestNormal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmplcxa1ny5/test_example.py", line 15, in test_exact_example
+    self.assertEqual(r["retained"], ["one", "two", "three"])
+AssertionError: Lists differ: ['one', 'two', 'three', 'four'] != ['one', 'two', 'three']
+
+First list contains 1 additional elements.
+First extra element 3:
+'four'
+
+- ['one', 'two', 'three', 'four']
+?                       --------
+
++ ['one', 'two', 'three']
+
+======================================================================
+FAIL: test_three_configurations (test_example.TestNormal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmplcxa1ny5/test_example.py", line 30, in test_three_configurations
+    self.assertEqual(got, [(2, 2, 6), (4, 4, 4), (8, 8, 0)])
+AssertionError: Lists differ: [(2, 3, 5), (4, 5, 3), (8, 8, 0)] != [(2, 2, 6), (4, 4, 4), (8, 8, 0)]
+
+First differing element 0:
+(2, 3, 5)
+(2, 2, 6)
+
+- [(2, 3, 5), (4, 5, 3), (8, 8, 0)]
+?      ^  ^       ^  ^
+
++ [(2, 2, 6), (4, 4, 4), (8, 8, 0)]
+?      ^  ^       ^  ^
+
+
+======================================================================
+FAIL: test_counts_add_up (test_example.TestTradeOff)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/ty/6fxqwjk11hz6924xg_l74xl80000gn/T/tmplcxa1ny5/test_example.py", line 119, in test_counts_add_up
+    self.assertLessEqual(len(r["retained"]), b)
+AssertionError: 1 not less than or equal to 0
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.012s
+
+FAILED (failures=7)
