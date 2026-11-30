@@ -315,6 +315,16 @@ In general, for clustering, you can use scatterplots to show clusters of data, s
 
 ---
 
+## 🧪 Applied lab: nearest-centroid assignment with an offline adapter (R37-T035)
+
+Centroid clustering assigns each point to its nearest centre. The [R37-T035 applied lab](applied-labs/r37-t035/README.md) implements that rule in plain Python, with squared Euclidean distance and a first-centroid tie rule. Points that aren't 2D are rejected. The distance calculation sits behind a small callable interface, the way a real system might call an external service. A **deterministic local mock adapter** is supplied, so it runs offline with no packages, keys or network. The lab README lists what this mock does *not* establish about a real service, such as latency, outages and rate limits.
+
+```bash
+python3 5-Clustering/1-Visualize/applied-labs/r37-t035/example.py
+```
+
+With centroids `(0,0)` and `(4,0)`, the points `(1,0), (3,0), (2,0)` map to `[0, 1, 0]`. `(2,0)` is a tie, so it goes to centroid 0. A simulated outage raises `ServiceError`, and the run ends with `OK: worked case matches`.
+
 ## 🚀Challenge
 
 In preparation for the next lesson, make a chart about the various clustering algorithms you might discover and use in a production environment. What kinds of problems is the clustering trying to address?

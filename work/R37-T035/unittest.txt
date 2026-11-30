@@ -1,0 +1,22 @@
+test_negated_adapter_fails_worked_case (test_example.TestDeliberatelyWrong) ... ok
+test_wrong_adapter_fails_worked_case (test_example.TestDeliberatelyWrong) ... ok
+test_planted_wrong_expectation_exits_nonzero (test_example.TestFreshProcess) ... ok
+test_script_exits_zero (test_example.TestFreshProcess) ... ok
+test_assign_only_uses_the_injected_service (test_example.TestInterface) ... ok
+test_swapping_adapter_changes_result (test_example.TestInterface) ... ok
+test_validation_happens_before_any_service_call (test_example.TestInterface) ... ok
+test_bad_centroid_rejected (test_example.TestInvalidAndFailures) ... ok
+test_empty_points (test_example.TestInvalidAndFailures) ... ok
+test_invalid_service_values_rejected (test_example.TestInvalidAndFailures) ... ok
+test_no_centroids_rejected (test_example.TestInvalidAndFailures) ... ok
+test_service_outage_becomes_service_error (test_example.TestInvalidAndFailures) ... ok
+test_wrong_dimensions_rejected (test_example.TestInvalidAndFailures) ... ok
+test_local_adapter_is_deterministic (test_example.TestWorkedCase) ... ok
+test_tie_goes_to_first_centroid (test_example.TestWorkedCase) ... ok
+test_worked_case (test_example.TestWorkedCase) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.027s
+
+OK
+exit code: 0
