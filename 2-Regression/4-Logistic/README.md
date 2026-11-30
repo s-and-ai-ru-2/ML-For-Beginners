@@ -393,3 +393,16 @@ Read the first few pages of [this paper from Stanford](https://web.stanford.edu/
 ## Assignment 
 
 [Retrying this regression](assignment.md)
+
+---
+
+## Applied Lab: Classification Evaluation — Offline Service Adapter (R37-T045)
+
+- **Lab:** [applied-labs/r37-t045/README.md](applied-labs/r37-t045/README.md)
+- **Scope & Limitations:** Computes confusion matrix, precision, and recall behind a `ClassificationEvaluator` interface using a deterministic `LocalEvaluator` mock adapter with an explicit zero-denominator policy (`precision = 0` when `TP + FP = 0`, `recall = 0` when `TP + FN = 0`). **Offline mock only** — does not establish real model inference latency, probability calibration, or distribution shift. Requires Python 3 standard library only.
+- **Invocation:**
+  ```bash
+  python3 2-Regression/4-Logistic/applied-labs/r37-t045/example.py
+  python3 -m unittest discover -s 2-Regression/4-Logistic/applied-labs/r37-t045 -p "test_*.py"
+  ```
+- **Fixture & Expected Output:** `y_true=[1, 1, 0, 0]`, `y_pred=[1, 0, 1, 0]` yields `TP=1, FN=1, FP=1, TN=1`, `precision=0.5`, `recall=0.5`; no positive predictions yields `precision=0`.
