@@ -284,3 +284,14 @@ Take a look at the many ways to visualize data. Make a list of the various libra
 ## Assignment
 
 [Exploring visualization](assignment.md)
+
+---
+## Applied Lab: Regression Evaluation (`R37-T047`)
+
+See [applied-labs/r37-t047/README.md](applied-labs/r37-t047/README.md) for a local **Python 3 standard library** example (`math`, `json`, `unittest` — no `pandas`, `scikit-learn`, or external datasets) that computes `MAE` and `RMSE` on paired real-valued observations and compares three **synthetic/simulated** residual configurations.
+
+- **Prerequisite tools:** Python 3 standard library (`python3`) and a local checkout.
+- **Exact invocation (example):** `python3 2-Regression/2-Data/applied-labs/r37-t047/example.py`
+- **Automated check:** `python3 -m unittest discover -s 2-Regression/2-Data/applied-labs/r37-t047 -p "test_*.py"`
+- **Fixture & expected output:** Compares 3 controlled configurations (`identical_arrays`: `n=3`, `MAE=0.0`, `RMSE=0.0`; `uniform_unit_errors`: `truth=[1,2,3], prediction=[1,3,2]`, `MAE=2/3`, `RMSE=sqrt(2/3)`; `single_outlier_same_mae`: `n=6`, `MAE=2/3`, `RMSE=sqrt(8/3)`); empty, mismatched, or non-finite inputs raise `ValueError`.
+- **Scope & limitations:** Operates on small synthetic fixtures only; makes no claims about trained-model performance, real hardware, or real-world dataset accuracy.

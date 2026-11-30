@@ -1,0 +1,13 @@
+test_boundary_single_element_and_negative_values (test_example.TestRegressionEvaluation) ... ok
+test_contract_fixture (test_example.TestRegressionEvaluation) ... ok
+test_controlled_configurations_tradeoff (test_example.TestRegressionEvaluation) ... ok
+test_identical_arrays_give_zero (test_example.TestRegressionEvaluation) ... ok
+test_rejects_empty_inputs (test_example.TestRegressionEvaluation) ... ok
+test_rejects_mismatched_lengths (test_example.TestRegressionEvaluation) ... ok
+test_rejects_non_finite_and_bool_values (test_example.TestRegressionEvaluation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
+exit_code=0

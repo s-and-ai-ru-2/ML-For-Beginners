@@ -1,0 +1,69 @@
+test_boundary_single_element_and_negative_values (test_example.TestRegressionEvaluation) ... FAIL
+test_contract_fixture (test_example.TestRegressionEvaluation) ... FAIL
+test_controlled_configurations_tradeoff (test_example.TestRegressionEvaluation) ... FAIL
+test_identical_arrays_give_zero (test_example.TestRegressionEvaluation) ... FAIL
+test_rejects_empty_inputs (test_example.TestRegressionEvaluation) ... FAIL
+test_rejects_mismatched_lengths (test_example.TestRegressionEvaluation) ... FAIL
+test_rejects_non_finite_and_bool_values (test_example.TestRegressionEvaluation) ... FAIL
+
+======================================================================
+FAIL: test_boundary_single_element_and_negative_values (test_example.TestRegressionEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/2-Regression/2-Data/applied-labs/r37-t047/test_example.py", line 22, in test_boundary_single_element_and_negative_values
+    self.assertEqual(single["mae"], 4.0)
+AssertionError: 999.0 != 4.0
+
+======================================================================
+FAIL: test_contract_fixture (test_example.TestRegressionEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/2-Regression/2-Data/applied-labs/r37-t047/test_example.py", line 12, in test_contract_fixture
+    self.assertAlmostEqual(res["mae"], 2.0 / 3.0, places=12)
+AssertionError: 999.0 != 0.6666666666666666 within 12 places (998.3333333333334 difference)
+
+======================================================================
+FAIL: test_controlled_configurations_tradeoff (test_example.TestRegressionEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/2-Regression/2-Data/applied-labs/r37-t047/test_example.py", line 46, in test_controlled_configurations_tradeoff
+    self.assertEqual(identical["mae"], 0.0)
+AssertionError: 999.0 != 0.0
+
+======================================================================
+FAIL: test_identical_arrays_give_zero (test_example.TestRegressionEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/2-Regression/2-Data/applied-labs/r37-t047/test_example.py", line 17, in test_identical_arrays_give_zero
+    self.assertEqual(res["mae"], 0.0)
+AssertionError: 999.0 != 0.0
+
+======================================================================
+FAIL: test_rejects_empty_inputs (test_example.TestRegressionEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/2-Regression/2-Data/applied-labs/r37-t047/test_example.py", line 28, in test_rejects_empty_inputs
+    evaluate_regression_errors([], [])
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_mismatched_lengths (test_example.TestRegressionEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/2-Regression/2-Data/applied-labs/r37-t047/test_example.py", line 32, in test_rejects_mismatched_lengths
+    evaluate_regression_errors([1.0, 2.0], [1.0])
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_rejects_non_finite_and_bool_values (test_example.TestRegressionEvaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paras/.gemini/antigravity/scratch/ML-For-Beginners/2-Regression/2-Data/applied-labs/r37-t047/test_example.py", line 36, in test_rejects_non_finite_and_bool_values
+    evaluate_regression_errors([1.0, float("nan")], [1.0, 2.0])
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+FAILED (failures=7)
+exit_code=1
