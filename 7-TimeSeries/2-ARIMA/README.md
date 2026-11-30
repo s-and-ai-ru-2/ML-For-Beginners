@@ -392,3 +392,16 @@ This lesson touches on only the basics of Time Series Forecasting with ARIMA. Ta
 ## Assignment
 
 [A new ARIMA model](assignment.md)
+
+---
+
+## Applied Lab: Bounded Conversation Memory (R37-T043)
+
+- **Lab:** [applied-labs/r37-t043/README.md](applied-labs/r37-t043/README.md)
+- **Scope & Limitations:** Local teaching fixture storing at most 3 records in arrival order (FIFO eviction) and returning deep copies to callers. **Simulation only** — not a production memory system (no persistence, threading, or token counting). Requires Python 3 standard library only.
+- **Invocation:**
+  ```bash
+  python3 7-TimeSeries/2-ARIMA/applied-labs/r37-t043/example.py
+  python3 -m unittest discover -s 7-TimeSeries/2-ARIMA/applied-labs/r37-t043 -p "test_*.py"
+  ```
+- **Fixture & Expected Output:** Adding `A`, `B`, `C`, `D` retains `['B', 'C', 'D']`; mutating the returned list leaves internal memory unchanged.
