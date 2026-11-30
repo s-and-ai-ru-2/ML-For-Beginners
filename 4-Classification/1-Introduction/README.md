@@ -297,3 +297,18 @@ Explore SMOTE's API. What use cases is it best used for? What problems does it s
 ## Assignment 
 
 [Explore classification methods](assignment.md)
+
+## Applied example: confusion matrix, precision and recall (local, simulated)
+
+The lesson balances classes but doesn't show how to evaluate predictions. This
+small standard-library example covers that for a binary case: how true/predicted
+label order, the precision and recall denominators, and class imbalance affect
+the metrics. See [applied-labs/r37-t037](./applied-labs/r37-t037/README.md).
+
+- Invocation: `python3 4-Classification/1-Introduction/applied-labs/r37-t037/example.py`
+- Fixture: `y_true=[1,1,0,0]`, `y_pred=[1,0,1,0]` (hand-written labels, no model)
+- Expected output: `TP=1 FN=1 FP=1 TN=1` and `precision=0.5 recall=0.5`
+- Policy: with no positive predictions, precision is defined as 0.0
+- Limits: binary labels only (this lesson's cuisine task is multiclass); tiny
+  simulated fixture; says nothing about real trained-model performance.
+  Prerequisites: Python 3 only.
