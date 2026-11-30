@@ -1,0 +1,22 @@
+test_no_actual_positives_recall_is_zero (test_example.TestBoundary) ... ok
+test_no_positive_predictions_precision_is_zero (test_example.TestBoundary) ... ok
+test_perfect_predictions (test_example.TestBoundary) ... ok
+test_single_sample (test_example.TestBoundary) ... ok
+test_default_run_prints_worked_cases (test_example.TestCliFreshProcess) ... ok
+test_invalid_input_exits_nonzero (test_example.TestCliFreshProcess) ... ok
+test_matching_expectation_exits_zero (test_example.TestCliFreshProcess) ... ok
+test_wrong_expectation_exits_nonzero (test_example.TestCliFreshProcess) ... ok
+test_deliberately_wrong_result_is_caught (test_example.TestFailure) ... ok
+test_empty_raises (test_example.TestFailure) ... ok
+test_length_mismatch_raises (test_example.TestFailure) ... ok
+test_non_binary_label_raises (test_example.TestFailure) ... ok
+test_imbalanced_classes (test_example.TestNormal) ... ok
+test_label_order_matters (test_example.TestNormal) ... ok
+test_worked_case_confusion_matrix (test_example.TestNormal) ... ok
+test_worked_case_precision_recall (test_example.TestNormal) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.074s
+
+OK
+exit code: 0

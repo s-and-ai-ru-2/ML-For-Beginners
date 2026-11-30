@@ -284,6 +284,23 @@ Now that you have cleaned the data, use [SMOTE](https://imbalanced-learn.org/dev
 
 ---
 
+## 🧪 Applied lab: evaluating a classifier (R37-T031)
+
+Once a classifier makes predictions, you need to measure how good they are. The [R37-T031 applied lab](applied-labs/r37-t031/README.md) is a small, local Python example. It computes a **confusion matrix**, **precision** and **recall** from fixed labels. It needs no extra packages or downloads. The predictions are hand-written fixtures, not output from a trained model.
+
+```bash
+python3 4-Classification/1-Introduction/applied-labs/r37-t031/example.py
+```
+
+Expected output for the worked case `y_true=[1,1,0,0]`, `y_pred=[1,0,1,0]`:
+
+```
+  TP=1 FN=1 FP=1 TN=1
+  precision=0.50 recall=0.50
+```
+
+When a denominator is 0 (for example, the model predicts no positives), the metric is reported as `0.0`. The lab README explains this policy, the label order, and where this binary example stops applying to the multi-class cuisine data in this lesson.
+
 ## 🚀Challenge
 
 This curriculum contains several interesting datasets. Dig through the `data` folders and see if any contain datasets that would be appropriate for binary or multi-class classification? What questions would you ask of this dataset?
