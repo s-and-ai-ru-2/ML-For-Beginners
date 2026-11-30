@@ -1,0 +1,11 @@
+test_add (test_example.TestDispatch.test_add) ... ok
+test_bad_json (test_example.TestDispatch.test_bad_json) ... ok
+test_failed_call_runs_no_tool (test_example.TestDispatch.test_failed_call_runs_no_tool) ... ok
+test_multiply (test_example.TestDispatch.test_multiply) ... ok
+test_string_argument (test_example.TestDispatch.test_string_argument) ... ok
+test_unknown_tool (test_example.TestDispatch.test_unknown_tool) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

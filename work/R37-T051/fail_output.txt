@@ -1,0 +1,29 @@
+test_add (test_example.TestDispatch.test_add) ... FAIL
+test_bad_json (test_example.TestDispatch.test_bad_json) ... ok
+test_failed_call_runs_no_tool (test_example.TestDispatch.test_failed_call_runs_no_tool) ... ok
+test_multiply (test_example.TestDispatch.test_multiply) ... ok
+test_string_argument (test_example.TestDispatch.test_string_argument) ... ok
+test_unknown_tool (test_example.TestDispatch.test_unknown_tool) ... ok
+
+======================================================================
+FAIL: test_add (test_example.TestDispatch.test_add)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/palakgiri/ML-For-Beginners/3-Web-App/1-Web-App/applied-labs/r37-t051/test_example.py", line 7, in test_add
+    self.assertEqual(dispatch({"tool": "add", "arguments": {"a": 2, "b": 3}}),
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     {"ok": True, "result": 999})
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'ok': True, 'result': 5} != {'ok': True, 'result': 999}
+- {'ok': True, 'result': 5}
+?                        ^
+
++ {'ok': True, 'result': 999}
+?                        ^^^
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+FAILED (failures=1)
+exit code: 1

@@ -343,3 +343,7 @@ There are many ways to build a web app to consume ML models. Make a list of the 
 ## Assignment
 
 [Try a different model](assignment.md)
+
+## Applied lab: typed tool dispatch (mock)
+
+See [applied-labs/r37-t051](applied-labs/r37-t051/README.md). It dispatches local JSON calls to add and multiply through an allowlist with numeric validation. This is a local simulation only and does not cover real service behavior.
