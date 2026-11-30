@@ -1,0 +1,38 @@
+{
+  "note": "local fixed-label teaching fixture; no trained model or external data",
+  "zero_denominator_policy": "return 0.0 when denominator is zero (TP + FP == 0 for precision; TP + FN == 0 for recall)",
+  "results": [
+    {
+      "name": "baseline_balanced",
+      "status": "ok",
+      "metrics": {
+        "tp": 1,
+        "fn": 1,
+        "fp": 1,
+        "tn": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "zero_denominator_policy": "return 0.0 when denominator is zero (TP + FP == 0 for precision; TP + FN == 0 for recall)"
+      }
+    },
+    {
+      "name": "invalid_missing_data",
+      "status": "error",
+      "error_type": "ValueError",
+      "error_message": "invalid label at index 1: expected 0 or 1, got y_true=None, y_pred=0"
+    },
+    {
+      "name": "recovery_no_positive_predictions",
+      "status": "ok",
+      "metrics": {
+        "tp": 0,
+        "fn": 1,
+        "fp": 0,
+        "tn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "zero_denominator_policy": "return 0.0 when denominator is zero (TP + FP == 0 for precision; TP + FN == 0 for recall)"
+      }
+    }
+  ]
+}

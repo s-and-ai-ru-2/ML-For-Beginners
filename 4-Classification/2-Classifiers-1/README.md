@@ -231,6 +231,22 @@ Since you are using the multiclass case, you need to choose what _scheme_ to use
 
 In this lesson, you used your cleaned data to build a machine learning model that can predict a national cuisine based on a series of ingredients. Take some time to read through the many options Scikit-learn provides to classify data. Dig deeper into the concept of 'solver' to understand what goes on behind the scenes.
 
+## Applied Lab: Binary Classification Evaluation — Failure and Recovery (`R37-T058`)
+
+See [applied-labs/r37-t058/README.md](applied-labs/r37-t058/README.md) for a local Python 3 standard-library example that computes a binary confusion matrix (`TP`, `FN`, `FP`, `TN`), precision, and recall with an explicit zero-denominator policy (`0.0` when `TP + FP == 0` or `TP + FN == 0`), exercises an invalid/missing-data failure, and demonstrates recovery on the next valid input.
+
+- **Scope and limitation**: Uses fixed local `0`/`1` label fixtures only (no trained model, dataset download, or external library).
+- **Fixtures**:
+  - `y_true=[1, 1, 0, 0], y_pred=[1, 0, 1, 0]` -> `TP=1, FN=1, FP=1, TN=1, precision=0.5, recall=0.5`
+  - `y_true=[1, None, 0], y_pred=[1, 0, 0]` -> `ValueError` recorded; pipeline continues
+  - `y_true=[1, 0, 0], y_pred=[0, 0, 0]` -> recovers with `precision=0.0, recall=0.0`
+- **Invocation** (from repo root):
+
+```bash
+python3 4-Classification/2-Classifiers-1/applied-labs/r37-t058/example.py
+python3 -m unittest discover -s 4-Classification/2-Classifiers-1/applied-labs/r37-t058 -p "test_*.py"
+```
+
 ## [Post-lecture quiz](https://ff-quizzes.netlify.app/en/ml/)
 
 ## Review & Self Study
