@@ -1,0 +1,17 @@
+test_cli_default_worked_example_output (test_example.TestTokenBudgetPreflight.test_cli_default_worked_example_output) ... ok
+test_empty_input_retains_none (test_example.TestTokenBudgetPreflight.test_empty_input_retains_none) ... ok
+test_exact_budget_boundary_has_no_truncation (test_example.TestTokenBudgetPreflight.test_exact_budget_boundary_has_no_truncation) ... ok
+test_negative_budget_raises_value_error (test_example.TestTokenBudgetPreflight.test_negative_budget_raises_value_error) ... ok
+test_non_int_budget_raises_type_error (test_example.TestTokenBudgetPreflight.test_non_int_budget_raises_type_error) ... ok
+test_non_string_text_raises_type_error (test_example.TestTokenBudgetPreflight.test_non_string_text_raises_type_error) ... ok
+test_whitespace_only_input_retains_none (test_example.TestTokenBudgetPreflight.test_whitespace_only_input_retains_none) ... ok
+test_within_budget_retains_all_tokens (test_example.TestTokenBudgetPreflight.test_within_budget_retains_all_tokens) ... ok
+test_worked_example_truncates_fourth_token (test_example.TestTokenBudgetPreflight.test_worked_example_truncates_fourth_token) ... ok
+test_zero_budget_truncates_all_tokens (test_example.TestTokenBudgetPreflight.test_zero_budget_truncates_all_tokens) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.000s
+
+OK
+
+EXIT_CODE=0

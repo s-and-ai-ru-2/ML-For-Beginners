@@ -1,0 +1,15 @@
+{
+  "worked_example": {
+    "text": "one two three four",
+    "budget": 3
+  },
+  "boundary_cases": [
+    {"text": "", "budget": 3},
+    {"text": "   \t\n  ", "budget": 3},
+    {"text": "one two three", "budget": 3},
+    {"text": "one two", "budget": 0}
+  ],
+  "failure_cases": [
+    {"text": "one two", "budget": -1, "expected_error": "ValueError"}
+  ]
+}

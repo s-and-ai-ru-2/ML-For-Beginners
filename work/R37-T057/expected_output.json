@@ -1,0 +1,15 @@
+{
+  "tokenizer_note": "teaching approximation (whitespace split), not a real model tokenizer",
+  "budget": 3,
+  "total_tokens": 4,
+  "retained_tokens": [
+    "one",
+    "two",
+    "three"
+  ],
+  "removed_tokens": [
+    "four"
+  ],
+  "removed_count": 1,
+  "truncated": true
+}

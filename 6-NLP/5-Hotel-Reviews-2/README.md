@@ -361,6 +361,20 @@ To review, the steps are:
 
 When you started, you had a dataset with columns and data but not all of it could be verified or used. You've explored the data, filtered out what you don't need, converted tags into something useful, calculated your own averages, added some sentiment columns and hopefully, learned some interesting things about processing natural text.
 
+## Applied Lab: Token-Budget Preflight (`R37-T057`)
+
+See [applied-labs/r37-t057/README.md](applied-labs/r37-t057/README.md) for a local Python standard-library worked example demonstrating token-budget preflight checking and explicit truncation reporting.
+
+- **Scope and limitation**: Uses a deterministic whitespace-split tokenizer as a **teaching approximation**, not a real model's subword/BPE tokenizer. No external model, API, GPU, or dataset download is required.
+- **Fixture**: `text = "one two three four"`, `budget = 3`
+- **Expected output**: retains `["one", "two", "three"]`, reports `removed_count = 1` (`["four"]`), `truncated = true`; empty input retains `[]`; negative budgets raise `ValueError`.
+- **Invocation** (from repo root):
+
+```bash
+python3 6-NLP/5-Hotel-Reviews-2/applied-labs/r37-t057/example.py
+python3 -m unittest discover -s 6-NLP/5-Hotel-Reviews-2/applied-labs/r37-t057 -p "test_*.py"
+```
+
 ## [Post-lecture quiz](https://ff-quizzes.netlify.app/en/ml/)
 
 ## Challenge
