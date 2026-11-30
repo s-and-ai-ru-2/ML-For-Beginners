@@ -1,0 +1,14 @@
+=== Worked example: Bounded conversation memory ===
+
+Step 1: add('A') → stored: ['A']
+Step 2: add('B') → stored: ['A', 'B']
+Step 3: add('C') → stored: ['A', 'B', 'C']
+Step 4: add('D') → stored: ['B', 'C', 'D']
+
+Final state after adding A, B, C, D: ['B', 'C', 'D']
+Expected: ['B', 'C', 'D'] — 'A' was evicted (FIFO)
+
+After mutating returned list: ['B', 'C', 'D', 'MUTATED']
+Internal state unchanged:     ['B', 'C', 'D']
+
+NOTE: This is a teaching fixture, not a production memory system.
