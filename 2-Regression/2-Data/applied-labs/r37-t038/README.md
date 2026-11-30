@@ -55,3 +55,31 @@ valid input after three failures and gives the same result as the first run.
 - Missing values must be fixed by the caller (drop, fill, re-collect); this lab
   does not do it for you.
 - Not tested against real hardware or cloud services; none are used.
+
+## Which part of the lesson this relates to
+The lesson ("Exercise - analyze the pumpkin data", "But wait! There's one more
+thing to do") prepares data: it checks for missing values with `isnull().sum()`,
+builds `Price` as the average of `Low Price` and `High Price`, and normalizes
+prices per bushel. It does not cover MAE, RMSE or residuals; this example
+extends it by showing how to score predictions against observations.
+
+| lesson idea | how this example relates |
+|-------------|--------------------------|
+| blanks and missing values in the raw data | a `None` in the input is rejected with its position instead of being ignored |
+| `Price` normalized per bushel | MAE and RMSE are in the same units as the values, for example dollars per bushel |
+| averaging columns to get `Price` | MAE and RMSE also average, so a missing or extra value changes the denominator |
+| correlation can miss patterns (Month heatmap) | one error number also hides where the errors occur |
+
+## Which part of the lesson this relates to
+The lesson ("Exercise - analyze the pumpkin data", "But wait! There's one more
+thing to do") prepares data: it checks for missing values with `isnull().sum()`,
+builds `Price` as the average of `Low Price` and `High Price`, and normalizes
+prices per bushel. It does not cover MAE, RMSE or residuals; this example
+extends it by showing how to score predictions against observations.
+
+| lesson idea | how this example relates |
+|-------------|--------------------------|
+| blanks and missing values in the raw data | a `None` in the input is rejected with its position instead of being ignored |
+| `Price` normalized per bushel | MAE and RMSE are in the same units as the values, for example dollars per bushel |
+| averaging columns to get `Price` | MAE and RMSE also average, so a missing or extra value changes the denominator |
+| correlation can miss patterns (Month heatmap) | one error number also hides where the errors occur |
