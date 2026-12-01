@@ -1,0 +1,24 @@
+test_bad_input_rejected (test_example.T.test_bad_input_rejected) ... ok
+test_complete_scenarios_pass (test_example.T.test_complete_scenarios_pass) ... ok
+test_missing_asset_fails (test_example.T.test_missing_asset_fails) ... FAIL
+test_trace_matches_verdict (test_example.T.test_trace_matches_verdict) ... ok
+test_unknown_threat_flagged (test_example.T.test_unknown_threat_flagged) ... ok
+test_unrelated_control_flagged (test_example.T.test_unrelated_control_flagged) ... ok
+
+======================================================================
+FAIL: test_missing_asset_fails (test_example.T.test_missing_asset_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/palakgiri/ML-For-Beginners/9-Real-World/1-Applications/applied-labs/r37-t054/test_example.py", line 19, in test_missing_asset_fails
+    self.assertEqual(r["verdict"], "pass")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'fail' != 'pass'
+- fail
++ pass
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+FAILED (failures=1)
+exit code: 1

@@ -145,3 +145,7 @@ The Wayfair data science team has several interesting videos on how they use ML 
 ## Assignment
 
 [A ML scavenger hunt](assignment.md)
+
+## Applied lab: security-scenario rubric (simulation)
+
+See [applied-labs/r37-t054](applied-labs/r37-t054/README.md). It checks fictional scenarios (asset, threat, control, residual risk) against a structural rubric and tests that the verdict matches the recorded trace. Local simulation only.
