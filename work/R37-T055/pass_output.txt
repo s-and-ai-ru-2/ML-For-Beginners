@@ -1,0 +1,12 @@
+test_bad_input_rejected (test_example.T.test_bad_input_rejected) ... ok
+test_comparison_table (test_example.T.test_comparison_table) ... ok
+test_missing_argument_rejected (test_example.T.test_missing_argument_rejected) ... ok
+test_rejected_never_reach_executor (test_example.T.test_rejected_never_reach_executor) ... ok
+test_tradeoff_stricter_costs_more_checks (test_example.T.test_tradeoff_stricter_costs_more_checks) ... ok
+test_unknown_tool_rejected (test_example.T.test_unknown_tool_rejected) ... ok
+test_valid_read_passes (test_example.T.test_valid_read_passes) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

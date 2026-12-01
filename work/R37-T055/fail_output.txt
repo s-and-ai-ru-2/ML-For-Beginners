@@ -1,0 +1,28 @@
+test_bad_input_rejected (test_example.T.test_bad_input_rejected) ... ok
+test_comparison_table (test_example.T.test_comparison_table) ... FAIL
+test_missing_argument_rejected (test_example.T.test_missing_argument_rejected) ... ok
+test_rejected_never_reach_executor (test_example.T.test_rejected_never_reach_executor) ... ok
+test_tradeoff_stricter_costs_more_checks (test_example.T.test_tradeoff_stricter_costs_more_checks) ... ok
+test_unknown_tool_rejected (test_example.T.test_unknown_tool_rejected) ... ok
+test_valid_read_passes (test_example.T.test_valid_read_passes) ... ok
+
+======================================================================
+FAIL: test_comparison_table (test_example.T.test_comparison_table)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/palakgiri/ML-For-Beginners/9-Real-World/2-Debugging-ML-Models/applied-labs/r37-t055/test_example.py", line 23, in test_comparison_table
+    self.assertEqual(compare(), EXPECTED)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {1: (3, 3, 6), 2: (4, 2, 11), 3: (6, 0, 15)} != {1: (3, 3, 6), 2: (4, 2, 11), 3: (5, 0, 15)}
+- {1: (3, 3, 6), 2: (4, 2, 11), 3: (6, 0, 15)}
+?                                   ^
+
++ {1: (3, 3, 6), 2: (4, 2, 11), 3: (5, 0, 15)}
+?                                   ^
+
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+FAILED (failures=1)
+exit code: 1

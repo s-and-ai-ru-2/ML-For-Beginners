@@ -169,3 +169,7 @@ Reference the following materials to learn more about responsible AI and how to 
 ## Assignment
 
 [Explore RAI dashboard](assignment.md) 
+
+## Applied lab: allowlisted action policy (simulation)
+
+See [applied-labs/r37-t055](applied-labs/r37-t055/README.md). It validates proposed actions against an allowlist and argument schema before a stub executor, and compares three strictness levels. Local simulation only.
