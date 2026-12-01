@@ -183,3 +183,7 @@ Although we won't cover them here, neural networks are sometimes used to enhance
 ## Assignment
 
 [Visualize some more time series](assignment.md)
+
+## Applied lab: chronological evaluation split (simulation)
+
+See [applied-labs/r37-t053](applied-labs/r37-t053/README.md). It splits timestamped observations into the earliest 60%, next 20% and latest 20%, and checks two independent implementations against each other. This is a local simulation only and trains no model.

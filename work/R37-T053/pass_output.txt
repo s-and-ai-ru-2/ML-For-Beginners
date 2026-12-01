@@ -1,0 +1,13 @@
+test_bad_item_rejected (test_example.TestSplit.test_bad_item_rejected) ... ok
+test_direct_matches_independent_method (test_example.TestSplit.test_direct_matches_independent_method) ... ok
+test_duplicate_timestamps_rejected (test_example.TestSplit.test_duplicate_timestamps_rejected) ... ok
+test_input_not_modified (test_example.TestSplit.test_input_not_modified) ... ok
+test_matches_expected_table (test_example.TestSplit.test_matches_expected_table) ... ok
+test_no_future_leakage (test_example.TestSplit.test_no_future_leakage) ... ok
+test_shuffled_input_is_sorted_first (test_example.TestSplit.test_shuffled_input_is_sorted_first) ... ok
+test_ten_ordered (test_example.TestSplit.test_ten_ordered) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
